@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.7",
-  "versionCode": 1000007,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.7/GGID-Track-1.0.7.apk",
-  "sha256": "ce651abc4d51544453ec020607624f8fd85cbd857c30039c0083d3cd6d8d8bf9",
-  "notes": "• Rekaman yang sudah pernah diputar sampai selesai kini tersimpan sementara di server. Saat dibuka lagi, video langsung diputar tanpa menunggu dashcam dan tanpa memakai kuota SIM dashcam, serta bisa dilompati dan dipercepat dengan bebas.\n• File rekaman yang tersimpan diberi tanda \"Tersimpan · tanpa kuota\" di daftar, dan memutarnya tidak meminta konfirmasi kuota.\n• Rekaman tersimpan dihapus otomatis 24 jam setelah terakhir diputar (paling banyak 5 file per dashcam).\n\nPerbarui dari Account → About → Update Now. Data masuk tetap tersimpan."
+  "versionName": "1.0.8",
+  "versionCode": 1000008,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.8/GGID-Track-1.0.8.apk",
+  "sha256": "96f82fa3634d930b32548126749056eff7e4ae3ca3135ed699288ee3cda21844",
+  "notes": "• Peta Live kini menampilkan Places dari web: marker, rute dan zona, dengan warna dan nama seperti di web. Tempat yang disembunyikan di web juga tidak tampil di aplikasi.\n• Tombol bendera di kiri bawah peta menyembunyikan atau menampilkan Places. Pilihan ini diingat di ponsel.\n\nPerbarui dari Account → About → Update Now. Data masuk tetap tersimpan."
 }
