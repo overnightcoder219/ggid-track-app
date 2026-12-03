@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.10",
+      "published_at": "2026-12-03T07:09:32Z",
+      "body": "## GGID Track 1.0.10\n\n- Halaman masuk punya tautan \"Lupa kata sandi?\": buka halaman web GGID Track untuk menerima tautan atur ulang kata sandi lewat e-mail.\n- Akun baru bisa diundang lewat e-mail: pengguna membuat kata sandinya sendiri dari tautan undangan, lalu masuk di aplikasi seperti biasa.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.10.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.9",
       "published_at": "2026-12-03T03:13:52Z",
       "body": "## GGID Track 1.0.9\n\n- Pilihan bahasa: Bahasa Indonesia atau English. Atur di Akun → Bahasa; pilihan ini tersimpan di akun dan berlaku juga di web GGID Track.\n- Seluruh teks aplikasi kini tersedia penuh dalam Bahasa Indonesia (menu, tombol dan judul) dan dalam English.\n- Halaman masuk punya tombol bahasa sebelum login.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.9.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.7",
       "published_at": "2026-11-26T06:40:36Z",
-      "body": "## GGID Track 1.0.7\n\n- Rekaman yang sudah pernah diputar sampai selesai kini tersimpan sementara di server. Saat dibuka lagi, video langsung diputar tanpa menunggu dashcam dan tanpa memakai kuota SIM dashcam, serta bisa dilompati dan dipercepat dengan bebas.\n- File rekaman yang tersimpan diberi tanda \"Tersimpan · tanpa kuota\" di daftar, dan memutarnya tidak meminta konfirmasi kuota.\n- Rekaman tersimpan dihapus otomatis 24 jam setelah terakhir diputar (paling banyak 5 file per dashcam).\n\nPerbarui dari Account → About → Update Now. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.7.apk",
