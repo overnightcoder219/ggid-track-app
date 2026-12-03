@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.8",
-  "versionCode": 1000008,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.8/GGID-Track-1.0.8.apk",
-  "sha256": "96f82fa3634d930b32548126749056eff7e4ae3ca3135ed699288ee3cda21844",
-  "notes": "• Peta Live kini menampilkan Places dari web: marker, rute dan zona, dengan warna dan nama seperti di web. Tempat yang disembunyikan di web juga tidak tampil di aplikasi.\n• Tombol bendera di kiri bawah peta menyembunyikan atau menampilkan Places. Pilihan ini diingat di ponsel.\n\nPerbarui dari Account → About → Update Now. Data masuk tetap tersimpan."
+  "versionName": "1.0.9",
+  "versionCode": 1000009,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.9/GGID-Track-1.0.9.apk",
+  "sha256": "9bb90e41332dbda08a77b493bdd9abd52f79399cdbe2cb55048f1777a84fcf79",
+  "notes": "• Pilihan bahasa: Bahasa Indonesia atau English. Atur di Akun → Bahasa; pilihan ini tersimpan di akun dan berlaku juga di web GGID Track.\n• Seluruh teks aplikasi kini tersedia penuh dalam Bahasa Indonesia (menu, tombol dan judul) dan dalam English.\n• Halaman masuk punya tombol bahasa sebelum login.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
