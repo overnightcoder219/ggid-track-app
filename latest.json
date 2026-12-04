@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.13",
-  "versionCode": 1000013,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.13/GGID-Track-1.0.13.apk",
-  "sha256": "f7696891da378e62a321e21dbc0862b6a9f3880d929bb74c494593c7d299f7c4",
-  "notes": "• Perbaikan peta Google yang tidak tampil di 1.0.12.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.14",
+  "versionCode": 1000014,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.14/GGID-Track-1.0.14.apk",
+  "sha256": "8c7dd21ecd98f65d6de86caf73f72caf54ec21473a52b16f07848d227a680508",
+  "notes": "• Laporan bug bisa membawa hingga 5 lampiran: beberapa foto dan 1 video (maksimal 60 detik).\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
