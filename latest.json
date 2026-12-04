@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.17",
-  "versionCode": 1000017,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.17/GGID-Track-1.0.17.apk",
-  "sha256": "9cba49ce7b11d9e9ad012c5d3e1b9fe24ad72ab7c9f7cb0977ecb122dd5fd6fb",
-  "notes": "• Jika syarat atau kebijakan kami diperbarui, jendela persetujuan muncul di atas aplikasi: baca dokumen yang diperbarui, centang kotaknya, lalu ketuk \"Lanjutkan\".\n• Layar Masuk kini punya tautan \"Daftar\" yang membuka halaman pendaftaran di browser.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.18",
+  "versionCode": 1000018,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.18/GGID-Track-1.0.18.apk",
+  "sha256": "beadb1624cefe1f88fea4485f24cc591dd4b9bdd74b3d56fd8b9d525c25fc756",
+  "notes": "• Setiap kolom isian kini menampilkan contoh atau petunjuk singkat, misalnya e-mail di layar Masuk, nama dan tipe perangkat, koordinat tempat, dan batas kecepatan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
