@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.17",
+      "published_at": "2026-12-04T16:22:19Z",
+      "body": "## GGID Track 1.0.17\n\n- Jika syarat atau kebijakan kami diperbarui, jendela persetujuan muncul di atas aplikasi: baca dokumen yang diperbarui, centang kotaknya, lalu ketuk \"Lanjutkan\".\n- Layar Masuk kini punya tautan \"Daftar\" yang membuka halaman pendaftaran di browser.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.17.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.16",
       "published_at": "2026-12-04T10:12:45Z",
       "body": "## GGID Track 1.0.16\n\n- Daftar kendaraan di layar Peta kini bisa ditarik naik dan turun mengikuti jari, lalu berhenti terbuka atau tertutup dengan mulus.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.16.apk",
-          "download_count": 0
+          "download_count": 6
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.14",
       "published_at": "2026-12-04T09:08:02Z",
-      "body": "## GGID Track 1.0.14\n\n- Laporan bug bisa membawa hingga 5 lampiran: beberapa foto dan 1 video (maksimal 60 detik).\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.14.apk",
@@ -62,7 +73,7 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.11.apk",
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
