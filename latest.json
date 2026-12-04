@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.18",
-  "versionCode": 1000018,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.18/GGID-Track-1.0.18.apk",
-  "sha256": "beadb1624cefe1f88fea4485f24cc591dd4b9bdd74b3d56fd8b9d525c25fc756",
-  "notes": "• Setiap kolom isian kini menampilkan contoh atau petunjuk singkat, misalnya e-mail di layar Masuk, nama dan tipe perangkat, koordinat tempat, dan batas kecepatan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.19",
+  "versionCode": 1000019,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.19/GGID-Track-1.0.19.apk",
+  "sha256": "63d9c342bfc9779d67d2bfd0c1149d53603944e8bd259f69aefa3656fd3f9b3c",
+  "notes": "• Filter status di Peta kini satu tombol, misalnya \"Semua 24\". Ketuk untuk melihat jumlah kendaraan per status dan memilih salah satunya.\n• Tombol peta (muat ulang, tampilkan semua, lokasi saya, tempat, layer) kini tersimpan di satu tombol alat di kanan atas. Ketuk untuk membukanya. Posisinya tetap dan tidak lagi ikut bergeser bersama daftar kendaraan, juga di tablet.\n• Menu pilihan dan tombol alat kini terbuka dan tertutup dengan gerakan bergulir yang halus.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
