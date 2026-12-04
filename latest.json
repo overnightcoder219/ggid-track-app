@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.11",
-  "versionCode": 1000011,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.11/GGID-Track-1.0.11.apk",
-  "sha256": "de9e36c7831d8da3cc6499a323860ca935f2c643c37c91e16dc8ca3f5f520108",
-  "notes": "• Aplikasi sekarang terhubung ke alamat server resmi api.sentragps.com.\n• Setelah memperbarui, masuk sekali lagi dengan e-mail dan kata sandi Anda.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang."
+  "versionName": "1.0.12",
+  "versionCode": 1000012,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.12/GGID-Track-1.0.12.apk",
+  "sha256": "4744d77d1e3dfdf0544dce32aa7ea0f4dc724a8d57d94666f7c8671389dae971",
+  "notes": "• Peta Google aktif lagi: pilih jenis peta Google di layar peta.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
