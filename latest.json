@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.14",
-  "versionCode": 1000014,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.14/GGID-Track-1.0.14.apk",
-  "sha256": "8c7dd21ecd98f65d6de86caf73f72caf54ec21473a52b16f07848d227a680508",
-  "notes": "• Laporan bug bisa membawa hingga 5 lampiran: beberapa foto dan 1 video (maksimal 60 detik).\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.15",
+  "versionCode": 1000015,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.15/GGID-Track-1.0.15.apk",
+  "sha256": "0d128e2165e355bc411063128d5f6cfa517e3dbe0e49e08b5da30500e7cc233c",
+  "notes": "• Daftar kendaraan di layar Peta kini naik dan turun dengan animasi halus.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
