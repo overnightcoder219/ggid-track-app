@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.19",
-  "versionCode": 1000019,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.19/GGID-Track-1.0.19.apk",
-  "sha256": "63d9c342bfc9779d67d2bfd0c1149d53603944e8bd259f69aefa3656fd3f9b3c",
-  "notes": "• Filter status di Peta kini satu tombol, misalnya \"Semua 24\". Ketuk untuk melihat jumlah kendaraan per status dan memilih salah satunya.\n• Tombol peta (muat ulang, tampilkan semua, lokasi saya, tempat, layer) kini tersimpan di satu tombol alat di kanan atas. Ketuk untuk membukanya. Posisinya tetap dan tidak lagi ikut bergeser bersama daftar kendaraan, juga di tablet.\n• Menu pilihan dan tombol alat kini terbuka dan tertutup dengan gerakan bergulir yang halus.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.20",
+  "versionCode": 1000020,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.20/GGID-Track-1.0.20.apk",
+  "sha256": "fd818eb9feec2f0c520b04a39f4c21286df41599e33482c647ba41f255a69bab",
+  "notes": "• Pemutar video (live, putar ulang rekaman SD) kini lebih bersih: tombol putar hanya berupa segitiga di tengah layar, tanpa lingkaran dan tanpa tulisan.\n• Jika video gagal dimulai, pesannya muncul sebentar di atas video lalu hilang sendiri, dan tombol di tengah berubah menjadi tombol muat ulang.\n• Kembali ke tab Peta dari tab lain kini langsung menampilkan peta, tanpa kedipan saat peta dimuat ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
