@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.20",
+      "published_at": "2026-12-04T20:10:08Z",
+      "body": "## GGID Track 1.0.20\n\n- Pemutar video (live, putar ulang rekaman SD) kini lebih bersih: tombol putar hanya berupa segitiga di tengah layar, tanpa lingkaran dan tanpa tulisan.\n- Jika video gagal dimulai, pesannya muncul sebentar di atas video lalu hilang sendiri, dan tombol di tengah berubah menjadi tombol muat ulang.\n- Kembali ke tab Peta dari tab lain kini langsung menampilkan peta, tanpa kedipan saat peta dimuat ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.20.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.19",
       "published_at": "2026-12-04T19:15:36Z",
       "body": "## GGID Track 1.0.19\n\n- Filter status di Peta kini satu tombol, misalnya \"Semua 24\". Ketuk untuk melihat jumlah kendaraan per status dan memilih salah satunya.\n- Tombol peta (muat ulang, tampilkan semua, lokasi saya, tempat, layer) kini tersimpan di satu tombol alat di kanan atas. Ketuk untuk membukanya. Posisinya tetap dan tidak lagi ikut bergeser bersama daftar kendaraan, juga di tablet.\n- Menu pilihan dan tombol alat kini terbuka dan tertutup dengan gerakan bergulir yang halus.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.19.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.17",
       "published_at": "2026-12-04T16:22:19Z",
-      "body": "## GGID Track 1.0.17\n\n- Jika syarat atau kebijakan kami diperbarui, jendela persetujuan muncul di atas aplikasi: baca dokumen yang diperbarui, centang kotaknya, lalu ketuk \"Lanjutkan\".\n- Layar Masuk kini punya tautan \"Daftar\" yang membuka halaman pendaftaran di browser.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.17.apk",
