@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.14",
+      "published_at": "2026-12-04T09:08:02Z",
+      "body": "## GGID Track 1.0.14\n\n- Laporan bug bisa membawa hingga 5 lampiran: beberapa foto dan 1 video (maksimal 60 detik).\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.14.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.13",
       "published_at": "2026-12-04T08:02:58Z",
       "body": "## GGID Track 1.0.13\n\n- Perbaikan peta Google yang tidak tampil di 1.0.12.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.13.apk",
-          "download_count": 0
+          "download_count": 6
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.11",
       "published_at": "2026-12-04T05:07:59Z",
-      "body": "## GGID Track 1.0.11\n\n- Aplikasi sekarang terhubung ke alamat server resmi api.sentragps.com.\n- Setelah memperbarui, masuk sekali lagi dengan e-mail dan kata sandi Anda.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.11.apk",
