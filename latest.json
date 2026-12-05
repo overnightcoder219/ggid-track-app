@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.22",
-  "versionCode": 1000022,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.22/GGID-Track-1.0.22.apk",
-  "sha256": "5f10db4b7757139e95bbc69aeed6452d9a35c839a72d29e3e3383bb353dfc04e",
-  "notes": "• Masuk dengan Google kini tersedia di aplikasi. Akun Google yang sudah terdaftar langsung masuk; jika belum terdaftar, halaman pendaftaran web terbuka."
+  "versionName": "1.0.23",
+  "versionCode": 1000023,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.23/GGID-Track-1.0.23.apk",
+  "sha256": "a0956c4ae76907b0787fbcede98407c4eb0dda02b1d42bd35ff6d1a111cb9469",
+  "notes": "• Tombol \"Daftar\" di layar masuk kini membuka SentraGPS Store, tempat akun baru dibuat dan paket dipilih.\n• Menu Akun punya item baru, Store, yang membuka SentraGPS Store untuk membeli atau memperpanjang paket.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
