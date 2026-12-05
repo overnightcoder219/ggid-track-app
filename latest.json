@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.21",
-  "versionCode": 1000021,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.21/GGID-Track-1.0.21.apk",
-  "sha256": "54aed4204f5c2aa6a378683cc35786c052617e95cff814236bc15c8e31dfe869",
-  "notes": "• Kendaraan demo (DEMO-01 s.d. DEMO-05) tidak lagi tampil di peta dan daftar akun asli. Admin bisa menampilkannya lewat Akun › Tampilkan kendaraan demo."
+  "versionName": "1.0.22",
+  "versionCode": 1000022,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.22/GGID-Track-1.0.22.apk",
+  "sha256": "5f10db4b7757139e95bbc69aeed6452d9a35c839a72d29e3e3383bb353dfc04e",
+  "notes": "• Masuk dengan Google kini tersedia di aplikasi. Akun Google yang sudah terdaftar langsung masuk; jika belum terdaftar, halaman pendaftaran web terbuka."
 }
