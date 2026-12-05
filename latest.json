@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.20",
-  "versionCode": 1000020,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.20/GGID-Track-1.0.20.apk",
-  "sha256": "fd818eb9feec2f0c520b04a39f4c21286df41599e33482c647ba41f255a69bab",
-  "notes": "• Pemutar video (live, putar ulang rekaman SD) kini lebih bersih: tombol putar hanya berupa segitiga di tengah layar, tanpa lingkaran dan tanpa tulisan.\n• Jika video gagal dimulai, pesannya muncul sebentar di atas video lalu hilang sendiri, dan tombol di tengah berubah menjadi tombol muat ulang.\n• Kembali ke tab Peta dari tab lain kini langsung menampilkan peta, tanpa kedipan saat peta dimuat ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.21",
+  "versionCode": 1000021,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.21/GGID-Track-1.0.21.apk",
+  "sha256": "54aed4204f5c2aa6a378683cc35786c052617e95cff814236bc15c8e31dfe869",
+  "notes": "• Kendaraan demo (DEMO-01 s.d. DEMO-05) tidak lagi tampil di peta dan daftar akun asli. Admin bisa menampilkannya lewat Akun › Tampilkan kendaraan demo."
 }
