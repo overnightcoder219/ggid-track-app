@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.27",
-  "versionCode": 1000027,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.27/GGID-Track-1.0.27.apk",
-  "sha256": "9f3ac9b0508eeaf6cbf9c5b28c1d2520725fb7480ea1b57c7ef5556a384fdc74",
-  "notes": "• Tab Kendaraan punya tombol filter di samping kolom cari. Daftar bisa disaring menurut tipe perangkat (dashcam atau GPS), kondisi (bergerak, idle, berhenti), jenis kendaraan, masa aktif yang habis dalam 30 hari atau sudah habis, dan kendaraan dengan alarm 10 menit terakhir. Tekan Hapus filter untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.28",
+  "versionCode": 1000028,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.28/GGID-Track-1.0.28.apk",
+  "sha256": "2f0c211a344987e15398bd1620e7b81379128ba384c3ce04ad52b114ed61e18a",
+  "notes": "• Tab Semua, Online, Offline dan Nonaktif di atas daftar kendaraan dipindah ke layar filter, di bagian Status (lengkap dengan jumlahnya). Daftar kendaraan kini langsung menampilkan semua kendaraan, dan Anda bisa memilih status lewat tombol filter di samping kolom cari.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
