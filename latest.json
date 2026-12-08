@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.30",
-  "versionCode": 1000030,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.30/GGID-Track-1.0.30.apk",
-  "sha256": "ddf4263b101aae447fa18b2e36ff1d0b413ac2d0b7c2d232316f37c9e097c2c0",
-  "notes": "• Saat Anda mencari atau memakai filter di tab Kendaraan, jumlah kendaraan yang ditemukan muncul di atas daftar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.31",
+  "versionCode": 1000031,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.31/GGID-Track-1.0.31.apk",
+  "sha256": "62ca07b07a10ce272b86b7087d6380eec6824f7cbf6737bf4bae11472645e768",
+  "notes": "• Filter di tab Kendaraan punya bagian Model perangkat. Isinya model yang tercatat di kendaraan Anda, ditambah Belum diisi untuk kendaraan yang modelnya kosong.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
