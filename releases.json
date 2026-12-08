@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.27",
+      "published_at": "2026-12-08T14:23:16Z",
+      "body": "## GGID Track 1.0.27\n\n- Tab Kendaraan punya tombol filter di samping kolom cari. Daftar bisa disaring menurut tipe perangkat (dashcam atau GPS), kondisi (bergerak, idle, berhenti), jenis kendaraan, masa aktif yang habis dalam 30 hari atau sudah habis, dan kendaraan dengan alarm 10 menit terakhir. Tekan Hapus filter untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.27.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.26",
       "published_at": "2026-12-08T11:30:19Z",
       "body": "## GGID Track 1.0.26\n\n- Halaman masuk dan Akun › Tentang kini menyebut Sentra GPS sebagai pengembang aplikasi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.26.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,11 +36,11 @@
     {
       "tag_name": "v1.0.23",
       "published_at": "2026-12-05T11:35:56Z",
-      "body": "## GGID Track 1.0.23\n\n- Tombol \"Daftar\" di layar masuk kini membuka SentraGPS Store, tempat akun baru dibuat dan paket dipilih.\n- Menu Akun punya item baru, Store, yang membuka SentraGPS Store untuk membeli atau memperpanjang paket.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.23.apk",
-          "download_count": 16
+          "download_count": 17
         }
       ]
     },
