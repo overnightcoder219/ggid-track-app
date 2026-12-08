@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.25",
+      "published_at": "2026-12-08T09:44:34Z",
+      "body": "## GGID Track 1.0.25\n\n**Tampilan baru**\n- Tampilan senada dengan situs Sentra GPS: header biru bergradasi, kartu transparan seperti kaca, dan tombol yang terasa ditekan.\n- Peta tampil penuh tanpa bilah judul.\n- Tab Peringatan berganti nama menjadi Kejadian. Kejadiannya dikelompokkan per hari, tiap jenis punya ikon sendiri, dan SOS serta kecelakaan tampil paling mencolok.\n- Akun dikelompokkan menjadi Tampilan, Pemantauan, dan Bantuan. \"Laporkan Bug\" kini bernama \"Laporkan masalah\".\n- Lama berhenti ditulis lengkap, misalnya \"26 mnt\" dan \"15 jam\".\n\n**Lebih cepat dan lebih jelas**\n- Aplikasi lebih cepat untuk akun dengan banyak kendaraan. Sebelumnya ketukan bisa telat beberapa detik.\n- Daftar Perangkat menampilkan kendaraan yang bergerak lebih dulu. Yang nonaktif ada di paling bawah.\n- Kendaraan yang tercatat bergerak tetapi lebih dari 10 menit tidak mengirim posisi kini ditandai \"Posisi lama\", tanpa kecepatan.\n- Layar yang masih mengambil data kini menampilkan \"Memuat…\". Sebelumnya sempat kosong atau tertulis tidak ada kendaraan.\n- Di peta Standar, warna dan arah penanda kini ikut berubah saat status kendaraan berubah.\n\nSemua fitur tetap ada. Perbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.25.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.23",
       "published_at": "2026-12-05T11:35:56Z",
       "body": "## GGID Track 1.0.23\n\n- Tombol \"Daftar\" di layar masuk kini membuka SentraGPS Store, tempat akun baru dibuat dan paket dipilih.\n- Menu Akun punya item baru, Store, yang membuka SentraGPS Store untuk membeli atau memperpanjang paket.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.23.apk",
-          "download_count": 11
+          "download_count": 16
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.21",
       "published_at": "2026-12-05T02:10:55Z",
-      "body": "## GGID Track 1.0.21\n\n- Kendaraan demo (DEMO-01 s.d. DEMO-05) tidak lagi tampil di peta dan daftar akun asli. Admin bisa menampilkannya lewat Akun › Tampilkan kendaraan demo.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.21.apk",
