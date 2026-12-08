@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.30",
+      "published_at": "2026-12-08T15:09:38Z",
+      "body": "## GGID Track 1.0.30\n\n- Saat Anda mencari atau memakai filter di tab Kendaraan, jumlah kendaraan yang ditemukan muncul di atas daftar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.30.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.29",
       "published_at": "2026-12-08T14:50:45Z",
       "body": "## GGID Track 1.0.29\n\n- Baris \"Semua kendaraan\" yang bisa dilipat di atas daftar kendaraan dihapus. Daftar langsung dimulai dari kendaraan pertama, dan jumlah kendaraan tetap terlihat di judul layar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.29.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -18,14 +29,14 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.28.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
     {
       "tag_name": "v1.0.27",
       "published_at": "2026-12-08T14:23:16Z",
-      "body": "## GGID Track 1.0.27\n\n- Tab Kendaraan punya tombol filter di samping kolom cari. Daftar bisa disaring menurut tipe perangkat (dashcam atau GPS), kondisi (bergerak, idle, berhenti), jenis kendaraan, masa aktif yang habis dalam 30 hari atau sudah habis, dan kendaraan dengan alarm 10 menit terakhir. Tekan Hapus filter untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.27.apk",
