@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.29",
+      "published_at": "2026-12-08T14:50:45Z",
+      "body": "## GGID Track 1.0.29\n\n- Baris \"Semua kendaraan\" yang bisa dilipat di atas daftar kendaraan dihapus. Daftar langsung dimulai dari kendaraan pertama, dan jumlah kendaraan tetap terlihat di judul layar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.29.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.28",
       "published_at": "2026-12-08T14:35:51Z",
       "body": "## GGID Track 1.0.28\n\n- Tab Semua, Online, Offline dan Nonaktif di atas daftar kendaraan dipindah ke layar filter, di bagian Status (lengkap dengan jumlahnya). Daftar kendaraan kini langsung menampilkan semua kendaraan, dan Anda bisa memilih status lewat tombol filter di samping kolom cari.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.26",
       "published_at": "2026-12-08T11:30:19Z",
-      "body": "## GGID Track 1.0.26\n\n- Halaman masuk dan Akun › Tentang kini menyebut Sentra GPS sebagai pengembang aplikasi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.26.apk",
