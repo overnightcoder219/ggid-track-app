@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.32",
+      "published_at": "2026-12-08T17:12:05Z",
+      "body": "## GGID Track 1.0.32\n\n- Admin: Tambah perangkat kini memakai daftar model resmi dari web admin (Aturan & kebijakan › Model perangkat). Perangkat baru langsung mendapat jam yang sesuai modelnya. Perangkat yang sudah berjalan tidak diubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.32.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.31",
       "published_at": "2026-12-08T16:54:26Z",
       "body": "## GGID Track 1.0.31\n\n- Filter di tab Kendaraan punya bagian Model perangkat. Isinya model yang tercatat di kendaraan Anda, ditambah Belum diisi untuk kendaraan yang modelnya kosong.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.31.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.29",
       "published_at": "2026-12-08T14:50:45Z",
-      "body": "## GGID Track 1.0.29\n\n- Baris \"Semua kendaraan\" yang bisa dilipat di atas daftar kendaraan dihapus. Daftar langsung dimulai dari kendaraan pertama, dan jumlah kendaraan tetap terlihat di judul layar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.29.apk",
