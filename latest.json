@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.23",
-  "versionCode": 1000023,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.23/GGID-Track-1.0.23.apk",
-  "sha256": "a0956c4ae76907b0787fbcede98407c4eb0dda02b1d42bd35ff6d1a111cb9469",
-  "notes": "• Tombol \"Daftar\" di layar masuk kini membuka SentraGPS Store, tempat akun baru dibuat dan paket dipilih.\n• Menu Akun punya item baru, Store, yang membuka SentraGPS Store untuk membeli atau memperpanjang paket.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.25",
+  "versionCode": 1000025,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.25/GGID-Track-1.0.25.apk",
+  "sha256": "8a2a53052a2854a4f196b1753ab53fbd98c3cf5652a455905fa3249dd6c4d9b7",
+  "notes": "Tampilan baru\n• Tampilan senada dengan situs Sentra GPS: header biru bergradasi, kartu transparan seperti kaca, dan tombol yang terasa ditekan.\n• Peta tampil penuh tanpa bilah judul.\n• Tab Peringatan berganti nama menjadi Kejadian. Kejadiannya dikelompokkan per hari, tiap jenis punya ikon sendiri, dan SOS serta kecelakaan tampil paling mencolok.\n• Akun dikelompokkan menjadi Tampilan, Pemantauan, dan Bantuan. \"Laporkan Bug\" kini bernama \"Laporkan masalah\".\n• Lama berhenti ditulis lengkap, misalnya \"26 mnt\" dan \"15 jam\".\n\nLebih cepat dan lebih jelas\n• Aplikasi lebih cepat untuk akun dengan banyak kendaraan. Sebelumnya ketukan bisa telat beberapa detik.\n• Daftar Perangkat menampilkan kendaraan yang bergerak lebih dulu. Yang nonaktif ada di paling bawah.\n• Kendaraan yang tercatat bergerak tetapi lebih dari 10 menit tidak mengirim posisi kini ditandai \"Posisi lama\", tanpa kecepatan.\n• Layar yang masih mengambil data kini menampilkan \"Memuat…\". Sebelumnya sempat kosong atau tertulis tidak ada kendaraan.\n• Di peta Standar, warna dan arah penanda kini ikut berubah saat status kendaraan berubah.\n\nSemua fitur tetap ada. Perbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
