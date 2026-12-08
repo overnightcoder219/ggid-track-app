@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.29",
-  "versionCode": 1000029,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.29/GGID-Track-1.0.29.apk",
-  "sha256": "6e75a0d9fe58151a02814c6d86a8ed7e14ee9ea772dc2795b25eb1c3b693f594",
-  "notes": "• Baris \"Semua kendaraan\" yang bisa dilipat di atas daftar kendaraan dihapus. Daftar langsung dimulai dari kendaraan pertama, dan jumlah kendaraan tetap terlihat di judul layar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.30",
+  "versionCode": 1000030,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.30/GGID-Track-1.0.30.apk",
+  "sha256": "ddf4263b101aae447fa18b2e36ff1d0b413ac2d0b7c2d232316f37c9e097c2c0",
+  "notes": "• Saat Anda mencari atau memakai filter di tab Kendaraan, jumlah kendaraan yang ditemukan muncul di atas daftar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
