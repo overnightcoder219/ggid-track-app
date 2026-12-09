@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.37",
-  "versionCode": 1000037,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.37/GGID-Track-1.0.37.apk",
-  "sha256": "32392934521ca864646072852ff1b9afe14ebee26d169759be9e85c91bbe6ca8",
-  "notes": "• Dashcam dikenali lebih tepat: jenis perangkat (dashcam atau GPS) kini dibaca dari lisensi, stok IMEI, dan model perangkat. Dashcam yang sebelumnya tidak menampilkan menu video, misalnya unit hasil pindahan server, sekarang ikut tampil di Live, Rekaman, dan filter Dashcam.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.40",
+  "versionCode": 1000040,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.40/GGID-Track-1.0.40.apk",
+  "sha256": "99df67a0f166d95eefff6f661f7cc95dfcd17829e1ab1bdccbafbb7591854f64",
+  "notes": "• Filter kendaraan: Tipe perangkat kini punya pilihan Belum diketahui, untuk perangkat yang jenisnya belum terbaca. Dashcam dan GPS juga lebih banyak yang dikenali, karena foto atau klip yang pernah dikirim dan protokol khusus pelacak GPS ikut dipakai sebagai petunjuk.\n• Juga dari 1.0.39: rekam video live ke Galeri dari Live (paling lama 5 menit), dan simpan gambar dari rekaman serta klip Galeri.\n• Juga dari 1.0.38: balasan perangkat tampil di daftar Perintah terakhir (dengan tanda Menunggu balasan), dan ikon kendaraan dari admin tampil di peta serta daftar kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
