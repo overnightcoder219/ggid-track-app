@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.40",
+      "published_at": "2026-12-09T12:33:19Z",
+      "body": "## GGID Track 1.0.40\n\n- Filter kendaraan: Tipe perangkat kini punya pilihan **Belum diketahui**, untuk perangkat yang jenisnya belum terbaca. Dashcam dan GPS juga lebih banyak yang dikenali, karena foto atau klip yang pernah dikirim dan protokol khusus pelacak GPS ikut dipakai sebagai petunjuk.\n- Juga dari 1.0.39: rekam video live ke Galeri dari Live (paling lama 5 menit), dan simpan gambar dari rekaman serta klip Galeri.\n- Juga dari 1.0.38: balasan perangkat tampil di daftar Perintah terakhir (dengan tanda Menunggu balasan), dan ikon kendaraan dari admin tampil di peta serta daftar kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.40.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.37",
       "published_at": "2026-12-09T09:38:55Z",
       "body": "## GGID Track 1.0.37\n\n- Dashcam dikenali lebih tepat: jenis perangkat (dashcam atau GPS) kini dibaca dari lisensi, stok IMEI, dan model perangkat. Dashcam yang sebelumnya tidak menampilkan menu video, misalnya unit hasil pindahan server, sekarang ikut tampil di Live, Rekaman, dan filter Dashcam.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.37.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.35",
       "published_at": "2026-12-09T08:28:40Z",
-      "body": "## GGID Track 1.0.35\n\n- Riwayat: bar geser waktu diganti grafik kecepatan. Sentuh atau geser grafik untuk pindah ke waktu itu, dan garis merah menunjukkan posisinya.\n- Waktu awal dan akhir tampil di bawah grafik.\n- Zoom grafik: cubit untuk memperbesar, geser dua jari untuk berpindah, atau pakai tombol − dan +. Tombol Tampilkan semua mengembalikan seluruh periode. Saat diputar, grafik ikut bergeser mengikuti posisi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.35.apk",
