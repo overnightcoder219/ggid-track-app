@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.37",
+      "published_at": "2026-12-09T09:38:55Z",
+      "body": "## GGID Track 1.0.37\n\n- Dashcam dikenali lebih tepat: jenis perangkat (dashcam atau GPS) kini dibaca dari lisensi, stok IMEI, dan model perangkat. Dashcam yang sebelumnya tidak menampilkan menu video, misalnya unit hasil pindahan server, sekarang ikut tampil di Live, Rekaman, dan filter Dashcam.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.37.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.36",
       "published_at": "2026-12-09T08:58:06Z",
       "body": "## GGID Track 1.0.36\n\n- Rekaman SD: pemutar ditata seperti pemutar video pada umumnya. Ikon suara, simpan, kecepatan, dan layar penuh ada di bagian bawah video, dengan tombol putar/jeda, waktu berjalan, bar geser, dan durasi di bawahnya. Tombol hilang sendiri saat video diputar; ketuk video untuk memunculkannya lagi.\n- Tanggal dan pilihan kanal sekarang ada di bawah video, di atas daftar rekaman.\n- Volume hanya muncul setelah ikon suara diketuk, lalu tertutup sendiri. Ini berlaku di Video Live dan Rekaman SD.\n- Tombol bicara di Video Live sekarang memakai ikon mikrofon (tahan untuk bicara).\n- Keluar dari layar penuh tidak lagi membuat peta berkedip.\n- Daftar Perangkat: tarik ke bawah untuk memuat ulang.\n\nSebelumnya (1.0.33–1.0.35): tombol putar, jeda, berhenti, dan kecepatan di Riwayat berupa ikon; grafik kecepatan Riwayat bisa digeser dan diperbesar dengan cubit; tombol Video Live (foto, suara, bicara, SD/HD, layar penuh) ada di baris sendiri di bawah video.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.36.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.32",
       "published_at": "2026-12-08T17:12:05Z",
-      "body": "## GGID Track 1.0.32\n\n- Admin: Tambah perangkat kini memakai daftar model resmi dari web admin (Aturan & kebijakan › Model perangkat). Perangkat baru langsung mendapat jam yang sesuai modelnya. Perangkat yang sudah berjalan tidak diubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.32.apk",
