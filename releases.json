@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.41",
+      "published_at": "2026-12-09T14:01:44Z",
+      "body": "## GGID Track 1.0.41\n\n- Dashcam lebih tepat dikenali: dashcam yang pernah mengirim foto, klip atau video live, atau punya perintah video, kini selalu tampil sebagai dashcam (misalnya di Live dan filter Tipe perangkat), walaupun catatannya menyebut GPS.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.41.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.40",
       "published_at": "2026-12-09T12:33:19Z",
       "body": "## GGID Track 1.0.40\n\n- Filter kendaraan: Tipe perangkat kini punya pilihan **Belum diketahui**, untuk perangkat yang jenisnya belum terbaca. Dashcam dan GPS juga lebih banyak yang dikenali, karena foto atau klip yang pernah dikirim dan protokol khusus pelacak GPS ikut dipakai sebagai petunjuk.\n- Juga dari 1.0.39: rekam video live ke Galeri dari Live (paling lama 5 menit), dan simpan gambar dari rekaman serta klip Galeri.\n- Juga dari 1.0.38: balasan perangkat tampil di daftar Perintah terakhir (dengan tanda Menunggu balasan), dan ikon kendaraan dari admin tampil di peta serta daftar kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.40.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.36",
       "published_at": "2026-12-09T08:58:06Z",
-      "body": "## GGID Track 1.0.36\n\n- Rekaman SD: pemutar ditata seperti pemutar video pada umumnya. Ikon suara, simpan, kecepatan, dan layar penuh ada di bagian bawah video, dengan tombol putar/jeda, waktu berjalan, bar geser, dan durasi di bawahnya. Tombol hilang sendiri saat video diputar; ketuk video untuk memunculkannya lagi.\n- Tanggal dan pilihan kanal sekarang ada di bawah video, di atas daftar rekaman.\n- Volume hanya muncul setelah ikon suara diketuk, lalu tertutup sendiri. Ini berlaku di Video Live dan Rekaman SD.\n- Tombol bicara di Video Live sekarang memakai ikon mikrofon (tahan untuk bicara).\n- Keluar dari layar penuh tidak lagi membuat peta berkedip.\n- Daftar Perangkat: tarik ke bawah untuk memuat ulang.\n\nSebelumnya (1.0.33–1.0.35): tombol putar, jeda, berhenti, dan kecepatan di Riwayat berupa ikon; grafik kecepatan Riwayat bisa digeser dan diperbesar dengan cubit; tombol Video Live (foto, suara, bicara, SD/HD, layar penuh) ada di baris sendiri di bawah video.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.36.apk",
