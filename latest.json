@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.32",
-  "versionCode": 1000032,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.32/GGID-Track-1.0.32.apk",
-  "sha256": "bb3ff7e04edaefddc7dde3e9a6c9e03bfd56a1330af1b78c24d71a3fcd603d9d",
-  "notes": "• Admin: Tambah perangkat kini memakai daftar model resmi dari web admin (Aturan & kebijakan › Model perangkat). Perangkat baru langsung mendapat jam yang sesuai modelnya. Perangkat yang sudah berjalan tidak diubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.35",
+  "versionCode": 1000035,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.35/GGID-Track-1.0.35.apk",
+  "sha256": "ea605aba21fcbea847d854fab010770cff5659cef355d302216c6f1e5ae3d3bd",
+  "notes": "• Riwayat: bar geser waktu diganti grafik kecepatan. Sentuh atau geser grafik untuk pindah ke waktu itu, dan garis merah menunjukkan posisinya.\n• Waktu awal dan akhir tampil di bawah grafik.\n• Zoom grafik: cubit untuk memperbesar, geser dua jari untuk berpindah, atau pakai tombol − dan +. Tombol Tampilkan semua mengembalikan seluruh periode. Saat diputar, grafik ikut bergeser mengikuti posisi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
