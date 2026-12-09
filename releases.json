@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.36",
+      "published_at": "2026-12-09T08:58:06Z",
+      "body": "## GGID Track 1.0.36\n\n- Rekaman SD: pemutar ditata seperti pemutar video pada umumnya. Ikon suara, simpan, kecepatan, dan layar penuh ada di bagian bawah video, dengan tombol putar/jeda, waktu berjalan, bar geser, dan durasi di bawahnya. Tombol hilang sendiri saat video diputar; ketuk video untuk memunculkannya lagi.\n- Tanggal dan pilihan kanal sekarang ada di bawah video, di atas daftar rekaman.\n- Volume hanya muncul setelah ikon suara diketuk, lalu tertutup sendiri. Ini berlaku di Video Live dan Rekaman SD.\n- Tombol bicara di Video Live sekarang memakai ikon mikrofon (tahan untuk bicara).\n- Keluar dari layar penuh tidak lagi membuat peta berkedip.\n- Daftar Perangkat: tarik ke bawah untuk memuat ulang.\n\nSebelumnya (1.0.33–1.0.35): tombol putar, jeda, berhenti, dan kecepatan di Riwayat berupa ikon; grafik kecepatan Riwayat bisa digeser dan diperbesar dengan cubit; tombol Video Live (foto, suara, bicara, SD/HD, layar penuh) ada di baris sendiri di bawah video.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.36.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.35",
       "published_at": "2026-12-09T08:28:40Z",
       "body": "## GGID Track 1.0.35\n\n- Riwayat: bar geser waktu diganti grafik kecepatan. Sentuh atau geser grafik untuk pindah ke waktu itu, dan garis merah menunjukkan posisinya.\n- Waktu awal dan akhir tampil di bawah grafik.\n- Zoom grafik: cubit untuk memperbesar, geser dua jari untuk berpindah, atau pakai tombol − dan +. Tombol Tampilkan semua mengembalikan seluruh periode. Saat diputar, grafik ikut bergeser mengikuti posisi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.35.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -18,14 +29,14 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.32.apk",
-          "download_count": 1
+          "download_count": 2
         }
       ]
     },
     {
       "tag_name": "v1.0.31",
       "published_at": "2026-12-08T16:54:26Z",
-      "body": "## GGID Track 1.0.31\n\n- Filter di tab Kendaraan punya bagian Model perangkat. Isinya model yang tercatat di kendaraan Anda, ditambah Belum diisi untuk kendaraan yang modelnya kosong.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.31.apk",
