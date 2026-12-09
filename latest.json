@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.44",
-  "versionCode": 1000044,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.44/GGID-Track-1.0.44.apk",
-  "sha256": "03ab9143efeee5e90b4821aec3dbd5639e41051186025cb2d9a3bd57b173e11b",
-  "notes": "• Video live mengikuti pengaturan admin: lama video sebelum berhenti otomatis dan perkiraan pemakaian data kini sesuai yang diatur admin.\n• Tombol HD tidak muncul untuk model dashcam yang ditandai admin tidak mendukung HD.\n• Status Bergerak memakai batas kecepatan yang sama dengan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.45",
+  "versionCode": 1000045,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.45/GGID-Track-1.0.45.apk",
+  "sha256": "ec416eba747637839a325c1d7946c11ecbbebaeacc38b1d3e868b6ce85fd0b0d",
+  "notes": "• Tambah Perangkat (admin): Tipe Perangkat kini dipilih dari menu tarik-turun berisi semua model resmi, dashcam maupun GPS, masing-masing bertanda jenisnya. Model yang belum ada di daftar bisa diketik lewat Model lain.\n• Perintah SMS setelah menambah perangkat memakai port sesuai model. Untuk model tanpa perintah SMS, aplikasi menampilkan alamat dan port server yang perlu diatur di perangkat.\n• Menu pilihan yang panjang kini bisa digulir.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
