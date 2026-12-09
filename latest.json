@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.41",
-  "versionCode": 1000041,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.41/GGID-Track-1.0.41.apk",
-  "sha256": "ef959c7998c3cb4bb66e645ce43b1a2a2be277e30444cb02cab584c2e34a00f3",
-  "notes": "• Dashcam lebih tepat dikenali: dashcam yang pernah mengirim foto, klip atau video live, atau punya perintah video, kini selalu tampil sebagai dashcam (misalnya di Live dan filter Tipe perangkat), walaupun catatannya menyebut GPS.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.44",
+  "versionCode": 1000044,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.44/GGID-Track-1.0.44.apk",
+  "sha256": "03ab9143efeee5e90b4821aec3dbd5639e41051186025cb2d9a3bd57b173e11b",
+  "notes": "• Video live mengikuti pengaturan admin: lama video sebelum berhenti otomatis dan perkiraan pemakaian data kini sesuai yang diatur admin.\n• Tombol HD tidak muncul untuk model dashcam yang ditandai admin tidak mendukung HD.\n• Status Bergerak memakai batas kecepatan yang sama dengan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
