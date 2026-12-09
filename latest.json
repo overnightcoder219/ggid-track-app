@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.36",
-  "versionCode": 1000036,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.36/GGID-Track-1.0.36.apk",
-  "sha256": "f402a471f83eb61417cbe062e82ecfbb89e8a9b1785d715ed018d3ae7569c5da",
-  "notes": "• Rekaman SD: pemutar ditata seperti pemutar video pada umumnya. Ikon suara, simpan, kecepatan, dan layar penuh ada di bagian bawah video, dengan tombol putar/jeda, waktu berjalan, bar geser, dan durasi di bawahnya. Tombol hilang sendiri saat video diputar; ketuk video untuk memunculkannya lagi.\n• Tanggal dan pilihan kanal sekarang ada di bawah video, di atas daftar rekaman.\n• Volume hanya muncul setelah ikon suara diketuk, lalu tertutup sendiri. Ini berlaku di Video Live dan Rekaman SD.\n• Tombol bicara di Video Live sekarang memakai ikon mikrofon (tahan untuk bicara).\n• Keluar dari layar penuh tidak lagi membuat peta berkedip.\n• Daftar Perangkat: tarik ke bawah untuk memuat ulang.\n\nSebelumnya (1.0.33–1.0.35): tombol putar, jeda, berhenti, dan kecepatan di Riwayat berupa ikon; grafik kecepatan Riwayat bisa digeser dan diperbesar dengan cubit; tombol Video Live (foto, suara, bicara, SD/HD, layar penuh) ada di baris sendiri di bawah video.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.37",
+  "versionCode": 1000037,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.37/GGID-Track-1.0.37.apk",
+  "sha256": "32392934521ca864646072852ff1b9afe14ebee26d169759be9e85c91bbe6ca8",
+  "notes": "• Dashcam dikenali lebih tepat: jenis perangkat (dashcam atau GPS) kini dibaca dari lisensi, stok IMEI, dan model perangkat. Dashcam yang sebelumnya tidak menampilkan menu video, misalnya unit hasil pindahan server, sekarang ikut tampil di Live, Rekaman, dan filter Dashcam.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
