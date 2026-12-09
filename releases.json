@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.44",
+      "published_at": "2026-12-09T17:00:16Z",
+      "body": "## GGID Track 1.0.44\n\n- Video live mengikuti pengaturan admin: lama video sebelum berhenti otomatis dan perkiraan pemakaian data kini sesuai yang diatur admin.\n- Tombol HD tidak muncul untuk model dashcam yang ditandai admin tidak mendukung HD.\n- Status Bergerak memakai batas kecepatan yang sama dengan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.44.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.41",
       "published_at": "2026-12-09T14:01:44Z",
       "body": "## GGID Track 1.0.41\n\n- Dashcam lebih tepat dikenali: dashcam yang pernah mengirim foto, klip atau video live, atau punya perintah video, kini selalu tampil sebagai dashcam (misalnya di Live dan filter Tipe perangkat), walaupun catatannya menyebut GPS.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.41.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.37",
       "published_at": "2026-12-09T09:38:55Z",
-      "body": "## GGID Track 1.0.37\n\n- Dashcam dikenali lebih tepat: jenis perangkat (dashcam atau GPS) kini dibaca dari lisensi, stok IMEI, dan model perangkat. Dashcam yang sebelumnya tidak menampilkan menu video, misalnya unit hasil pindahan server, sekarang ikut tampil di Live, Rekaman, dan filter Dashcam.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.37.apk",
