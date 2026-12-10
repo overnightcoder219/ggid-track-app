@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.45",
-  "versionCode": 1000045,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.45/GGID-Track-1.0.45.apk",
-  "sha256": "ec416eba747637839a325c1d7946c11ecbbebaeacc38b1d3e868b6ce85fd0b0d",
-  "notes": "• Tambah Perangkat (admin): Tipe Perangkat kini dipilih dari menu tarik-turun berisi semua model resmi, dashcam maupun GPS, masing-masing bertanda jenisnya. Model yang belum ada di daftar bisa diketik lewat Model lain.\n• Perintah SMS setelah menambah perangkat memakai port sesuai model. Untuk model tanpa perintah SMS, aplikasi menampilkan alamat dan port server yang perlu diatur di perangkat.\n• Menu pilihan yang panjang kini bisa digulir.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.38",
+  "versionCode": 1000038,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.38/GGID-Track-1.0.38.apk",
+  "sha256": "576b7d24748386392c83723a10a6d5f6fdb7c1d485e40cd7e18e1cde8f89abe8",
+  "notes": "• Perintah: di bawah form ada daftar Perintah terakhir. Balasan perangkat tampil di baris perintahnya. Selama menunggu ada tanda Menunggu balasan, dan kalau dalam 5 menit tidak ada balasan tertulis Tidak ada balasan. Balasan muncul sendiri tanpa perlu memuat ulang, atau tarik layar ke bawah untuk memeriksa sekarang.\n• Ikon kendaraan dari admin kini tampil di peta dan daftar kendaraan, transparan dengan titik warna status di pojoknya. Kendaraan tanpa ikon pilihan tetap memakai ikon biasa.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
