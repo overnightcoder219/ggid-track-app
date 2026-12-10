@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.38",
+      "published_at": "2026-12-10T03:25:08Z",
+      "body": "## GGID Track 1.0.38\n\n- Perintah: di bawah form ada daftar Perintah terakhir. Balasan perangkat tampil di baris perintahnya. Selama menunggu ada tanda Menunggu balasan, dan kalau dalam 5 menit tidak ada balasan tertulis Tidak ada balasan. Balasan muncul sendiri tanpa perlu memuat ulang, atau tarik layar ke bawah untuk memeriksa sekarang.\n- Ikon kendaraan dari admin kini tampil di peta dan daftar kendaraan, transparan dengan titik warna status di pojoknya. Kendaraan tanpa ikon pilihan tetap memakai ikon biasa.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.38.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.45",
       "published_at": "2026-12-09T18:11:30Z",
       "body": "## GGID Track 1.0.45\n\n- Tambah Perangkat (admin): Tipe Perangkat kini dipilih dari menu tarik-turun berisi semua model resmi, dashcam maupun GPS, masing-masing bertanda jenisnya. Model yang belum ada di daftar bisa diketik lewat Model lain.\n- Perintah SMS setelah menambah perangkat memakai port sesuai model. Untuk model tanpa perintah SMS, aplikasi menampilkan alamat dan port server yang perlu diatur di perangkat.\n- Menu pilihan yang panjang kini bisa digulir.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.41",
       "published_at": "2026-12-09T14:01:44Z",
-      "body": "## GGID Track 1.0.41\n\n- Dashcam lebih tepat dikenali: dashcam yang pernah mengirim foto, klip atau video live, atau punya perintah video, kini selalu tampil sebagai dashcam (misalnya di Live dan filter Tipe perangkat), walaupun catatannya menyebut GPS.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.41.apk",
