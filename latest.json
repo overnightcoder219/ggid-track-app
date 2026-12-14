@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.46",
-  "versionCode": 1000046,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.46/GGID-Track-1.0.46.apk",
-  "sha256": "ebdec3badcd1c1fcafd56df201923a6c1fb0ec68f4fbf626ae148cee027fc2e8",
-  "notes": "• Peta: kendaraan yang memakai ikon dari admin kini tampil dengan gambarnya di dalam lingkaran warna status, lengkap dengan panah arah, sama seperti di web.\n• Daftar kendaraan di peta dan daftar Perangkat kini menampilkan gambar ikon yang sama untuk tiap kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.47",
+  "versionCode": 1000047,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.47/GGID-Track-1.0.47.apk",
+  "sha256": "64763af686d6b371284e8e0c11f7a84c84fcdb7a5a41212f2410059ef9230c39",
+  "notes": "• Peta: daftar kendaraan di bawah peta kini lebih ringan di HP kelas bawah. Saat posisi baru masuk, hanya baris kendaraan yang berubah yang digambar ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
