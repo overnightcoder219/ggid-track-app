@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.47",
-  "versionCode": 1000047,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.47/GGID-Track-1.0.47.apk",
-  "sha256": "64763af686d6b371284e8e0c11f7a84c84fcdb7a5a41212f2410059ef9230c39",
-  "notes": "• Peta: daftar kendaraan di bawah peta kini lebih ringan di HP kelas bawah. Saat posisi baru masuk, hanya baris kendaraan yang berubah yang digambar ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.48",
+  "versionCode": 1000048,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.48/GGID-Track-1.0.48.apk",
+  "sha256": "a0cc4fac118e4fd1154e27f3ad199c1d3f95b08926e67b5347f60f1bbed416e5",
+  "notes": "• Peta: tiap kendaraan di daftar bawah peta kini punya kotak centang. Centang beberapa kendaraan, dan peta hanya menampilkan kendaraan itu serta terus mengikutinya saat bergerak. Hapus semua centang untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
