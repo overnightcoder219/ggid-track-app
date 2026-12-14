@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.48",
-  "versionCode": 1000048,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.48/GGID-Track-1.0.48.apk",
-  "sha256": "a0cc4fac118e4fd1154e27f3ad199c1d3f95b08926e67b5347f60f1bbed416e5",
-  "notes": "• Peta: tiap kendaraan di daftar bawah peta kini punya kotak centang. Centang beberapa kendaraan, dan peta hanya menampilkan kendaraan itu serta terus mengikutinya saat bergerak. Hapus semua centang untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.49",
+  "versionCode": 1000049,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.49/GGID-Track-1.0.49.apk",
+  "sha256": "50f76f96f8eda3aa84e461d4129c22ca73107fb5bc5176b001ef471ead75de3a",
+  "notes": "• Peta: kotak centang di daftar kendaraan diganti tombol Filter di samping pilihan status. Filter terbuka sebagai jendela kecil di atas peta, dengan tombol Reset dan Terapkan. Pilihannya sama dengan filter di tab Kendaraan, jadi peta dan daftar di bawahnya hanya menampilkan kendaraan yang lolos filter, dan peta langsung menyesuaikan tampilan ke kendaraan itu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
