@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.50",
+      "published_at": "2026-12-15T16:04:15Z",
+      "body": "## GGID Track 1.0.50\n\n- Peta: saat menampilkan semua kendaraan, peta tidak lagi diperkecil terlalu jauh. Bagian peta yang tertutup daftar kendaraan di bawah ikut dihitung, jadi semua kendaraan terlihat di atas daftar dan tidak tersembunyi di belakangnya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.50.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.49",
       "published_at": "2026-12-14T21:03:18Z",
       "body": "## GGID Track 1.0.49\n\n- Peta: kotak centang di daftar kendaraan diganti tombol Filter di samping pilihan status. Filter terbuka sebagai jendela kecil di atas peta, dengan tombol Reset dan Terapkan. Pilihannya sama dengan filter di tab Kendaraan, jadi peta dan daftar di bawahnya hanya menampilkan kendaraan yang lolos filter, dan peta langsung menyesuaikan tampilan ke kendaraan itu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.47",
       "published_at": "2026-12-14T03:34:12Z",
-      "body": "## GGID Track 1.0.47\n\n- Peta: daftar kendaraan di bawah peta kini lebih ringan di HP kelas bawah. Saat posisi baru masuk, hanya baris kendaraan yang berubah yang digambar ulang.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.47.apk",
