@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.51",
+      "published_at": "2026-12-16T04:55:57Z",
+      "body": "## GGID Track 1.0.51\n\n- Live dashcam: kalau dashcam lama tidak dipakai, percobaan pertama sering ditolak karena koneksinya perlu disambung ulang. Sekarang aplikasi mencoba lagi sendiri beberapa detik kemudian, jadi Anda tidak perlu menekan Coba lagi.\n- Peta: tempat (marker, rute, zona) tidak lagi tampil saat aplikasi dibuka. Tekan tombol bendera di peta untuk menampilkannya; pilihan Anda tetap tersimpan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.51.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.50",
       "published_at": "2026-12-15T16:04:15Z",
       "body": "## GGID Track 1.0.50\n\n- Peta: saat menampilkan semua kendaraan, peta tidak lagi diperkecil terlalu jauh. Bagian peta yang tertutup daftar kendaraan di bawah ikut dihitung, jadi semua kendaraan terlihat di atas daftar dan tidak tersembunyi di belakangnya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.50.apk",
-          "download_count": 3
+          "download_count": 5
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.48",
       "published_at": "2026-12-14T20:42:22Z",
-      "body": "## GGID Track 1.0.48\n\n- Peta: tiap kendaraan di daftar bawah peta kini punya kotak centang. Centang beberapa kendaraan, dan peta hanya menampilkan kendaraan itu serta terus mengikutinya saat bergerak. Hapus semua centang untuk melihat semua kendaraan lagi.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.48.apk",
