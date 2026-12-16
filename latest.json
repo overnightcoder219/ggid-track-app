@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.52",
-  "versionCode": 1000052,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.52/GGID-Track-1.0.52.apk",
-  "sha256": "a23926fc389fc813688994a954e192f0247d305bd1de90a47d5dee6fde0d5012",
-  "notes": "• Riwayat: periode panjang (misalnya seminggu) untuk kendaraan yang sering mengirim posisi sekarang bisa dimuat. Sebelumnya permintaan berhenti setelah 15 detik dan muncul pesan \"Respons server tidak dikenali\". Data juga dikirim dalam bentuk terkompresi, jadi jauh lebih hemat kuota.\n• Riwayat: tombol di panel bawah tidak lagi tertutup tombol navigasi Android, dan tanggal akhir periode tidak terpotong.\n• Peta Google: nama toko, hotel dan restoran dari Google tidak lagi ditampilkan, supaya kendaraan dan rute lebih mudah dilihat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.53",
+  "versionCode": 1000053,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.53/GGID-Track-1.0.53.apk",
+  "sha256": "eb101499aa0e3321bffe86004935ae949288fe2fbb798613c9a625c6836c8c42",
+  "notes": "• Status kendaraan: kendaraan yang mesinnya hidup tapi diam (0 km/h) sekarang tampil Idle (oranye), bukan Bergerak (hijau). Beberapa GPS tracker, misalnya Teltonika, menganggap getaran mesin sebagai gerakan; sekarang kendaraan baru dianggap Bergerak kalau kecepatannya mencapai batas yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
