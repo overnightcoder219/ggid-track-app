@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.51",
-  "versionCode": 1000051,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.51/GGID-Track-1.0.51.apk",
-  "sha256": "2833f956e8e7d34253d3ae4abb2145e44965d79eb8f8007d2d8684a0564cac7d",
-  "notes": "• Live dashcam: kalau dashcam lama tidak dipakai, percobaan pertama sering ditolak karena koneksinya perlu disambung ulang. Sekarang aplikasi mencoba lagi sendiri beberapa detik kemudian, jadi Anda tidak perlu menekan Coba lagi.\n• Peta: tempat (marker, rute, zona) tidak lagi tampil saat aplikasi dibuka. Tekan tombol bendera di peta untuk menampilkannya; pilihan Anda tetap tersimpan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.52",
+  "versionCode": 1000052,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.52/GGID-Track-1.0.52.apk",
+  "sha256": "a23926fc389fc813688994a954e192f0247d305bd1de90a47d5dee6fde0d5012",
+  "notes": "• Riwayat: periode panjang (misalnya seminggu) untuk kendaraan yang sering mengirim posisi sekarang bisa dimuat. Sebelumnya permintaan berhenti setelah 15 detik dan muncul pesan \"Respons server tidak dikenali\". Data juga dikirim dalam bentuk terkompresi, jadi jauh lebih hemat kuota.\n• Riwayat: tombol di panel bawah tidak lagi tertutup tombol navigasi Android, dan tanggal akhir periode tidak terpotong.\n• Peta Google: nama toko, hotel dan restoran dari Google tidak lagi ditampilkan, supaya kendaraan dan rute lebih mudah dilihat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
