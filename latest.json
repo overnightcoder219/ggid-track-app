@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.50",
-  "versionCode": 1000050,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.50/GGID-Track-1.0.50.apk",
-  "sha256": "bc1f84e2a676134e195948666ba38c35da660a701003d017bf286812551b2fc0",
-  "notes": "• Peta: saat menampilkan semua kendaraan, peta tidak lagi diperkecil terlalu jauh. Bagian peta yang tertutup daftar kendaraan di bawah ikut dihitung, jadi semua kendaraan terlihat di atas daftar dan tidak tersembunyi di belakangnya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.51",
+  "versionCode": 1000051,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.51/GGID-Track-1.0.51.apk",
+  "sha256": "2833f956e8e7d34253d3ae4abb2145e44965d79eb8f8007d2d8684a0564cac7d",
+  "notes": "• Live dashcam: kalau dashcam lama tidak dipakai, percobaan pertama sering ditolak karena koneksinya perlu disambung ulang. Sekarang aplikasi mencoba lagi sendiri beberapa detik kemudian, jadi Anda tidak perlu menekan Coba lagi.\n• Peta: tempat (marker, rute, zona) tidak lagi tampil saat aplikasi dibuka. Tekan tombol bendera di peta untuk menampilkannya; pilihan Anda tetap tersimpan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
