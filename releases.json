@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.53",
+      "published_at": "2026-12-16T08:00:41Z",
+      "body": "## GGID Track 1.0.53\n\n- Status kendaraan: kendaraan yang mesinnya hidup tapi diam (0 km/h) sekarang tampil Idle (oranye), bukan Bergerak (hijau). Beberapa GPS tracker, misalnya Teltonika, menganggap getaran mesin sebagai gerakan; sekarang kendaraan baru dianggap Bergerak kalau kecepatannya mencapai batas yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.53.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.52",
       "published_at": "2026-12-16T05:12:37Z",
       "body": "## GGID Track 1.0.52\n\n- Riwayat: periode panjang (misalnya seminggu) untuk kendaraan yang sering mengirim posisi sekarang bisa dimuat. Sebelumnya permintaan berhenti setelah 15 detik dan muncul pesan \"Respons server tidak dikenali\". Data juga dikirim dalam bentuk terkompresi, jadi jauh lebih hemat kuota.\n- Riwayat: tombol di panel bawah tidak lagi tertutup tombol navigasi Android, dan tanggal akhir periode tidak terpotong.\n- Peta Google: nama toko, hotel dan restoran dari Google tidak lagi ditampilkan, supaya kendaraan dan rute lebih mudah dilihat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.52.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.50",
       "published_at": "2026-12-15T16:04:15Z",
-      "body": "## GGID Track 1.0.50\n\n- Peta: saat menampilkan semua kendaraan, peta tidak lagi diperkecil terlalu jauh. Bagian peta yang tertutup daftar kendaraan di bawah ikut dihitung, jadi semua kendaraan terlihat di atas daftar dan tidak tersembunyi di belakangnya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.50.apk",
