@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.55",
+      "published_at": "2026-12-17T15:20:43Z",
+      "body": "## GGID Track 1.0.55\n\n- Kamera Live di web dirapikan: semua tombol ada di atas gambar dan hanya berisi ikon, namanya muncul saat kursor diarahkan. Ada pilihan tampilan (1 besar, 2 berdampingan, Semua), Putar semua, Hentikan semua, dan kartu ringkasan kendaraan.\n- Kartu ringkasan menampilkan kuota video bulan ini. Di aplikasi, kontrol di atas gambar tampil dan hilang saat gambar diketuk.\n- Web kini bisa mengirim pesan suara ke pengemudi: tahan tombol Mic, lalu lepas untuk mengirim. Tombol Telepon sudah ada tetapi baru menampilkan Segera hadir.\n- Di aplikasi, Mic dan Telepon kini tampil di setiap tile dashcam. Kalau belum bisa dipakai, ada penjelasannya.\n- Perkiraan pemakaian data kini diberi catatan bahwa pemakaian sebenarnya bisa berbeda, dan BBM di Riwayat ditandai sebagai perkiraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.55.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.54",
       "published_at": "2026-12-17T13:02:03Z",
       "body": "## GGID Track 1.0.54\n\n- Dukungan dashcam Jimi JC400: live dan rekaman kartu SD bisa dibuka dari tombol Kamera dan halaman Rekaman, sama seperti dashcam lain. Suara dan HD diatur admin per kendaraan, jadi tile JC400 tidak punya tombol Suara dan HD, tapi suara tetap bisa dibisukan atau dikecilkan di tile. Rekaman kartu SD diputar tanpa pengatur kecepatan dan tanpa geser waktu.\n- Rekaman kartu SD JC400: tombol Simpan 1 menit mengirim menit yang sedang ditonton ke tab Foto (kalau rekaman belum diputar, menit pertamanya). Kamera butuh sampai 1,5 menit untuk mengirimnya, jadi biarkan layar tetap terbuka.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.54.apk",
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.52",
       "published_at": "2026-12-16T05:12:37Z",
-      "body": "## GGID Track 1.0.52\n\n- Riwayat: periode panjang (misalnya seminggu) untuk kendaraan yang sering mengirim posisi sekarang bisa dimuat. Sebelumnya permintaan berhenti setelah 15 detik dan muncul pesan \"Respons server tidak dikenali\". Data juga dikirim dalam bentuk terkompresi, jadi jauh lebih hemat kuota.\n- Riwayat: tombol di panel bawah tidak lagi tertutup tombol navigasi Android, dan tanggal akhir periode tidak terpotong.\n- Peta Google: nama toko, hotel dan restoran dari Google tidak lagi ditampilkan, supaya kendaraan dan rute lebih mudah dilihat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.52.apk",
