@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.56",
+      "published_at": "2026-12-17T19:01:26Z",
+      "body": "## GGID Track 1.0.56\n\n- Ikon kendaraan di semua peta kini lebih besar dan ada pilihan Sangat besar.\n- Ukuran ikon bisa Anda pilih sendiri di Akun → Peta → Ukuran ikon kendaraan. Pilih Ikuti bawaan kalau ingin memakai ukuran yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.56.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.55",
       "published_at": "2026-12-17T15:20:43Z",
       "body": "## GGID Track 1.0.55\n\n- Kamera Live di web dirapikan: semua tombol ada di atas gambar dan hanya berisi ikon, namanya muncul saat kursor diarahkan. Ada pilihan tampilan (1 besar, 2 berdampingan, Semua), Putar semua, Hentikan semua, dan kartu ringkasan kendaraan.\n- Kartu ringkasan menampilkan kuota video bulan ini. Di aplikasi, kontrol di atas gambar tampil dan hilang saat gambar diketuk.\n- Web kini bisa mengirim pesan suara ke pengemudi: tahan tombol Mic, lalu lepas untuk mengirim. Tombol Telepon sudah ada tetapi baru menampilkan Segera hadir.\n- Di aplikasi, Mic dan Telepon kini tampil di setiap tile dashcam. Kalau belum bisa dipakai, ada penjelasannya.\n- Perkiraan pemakaian data kini diberi catatan bahwa pemakaian sebenarnya bisa berbeda, dan BBM di Riwayat ditandai sebagai perkiraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.53",
       "published_at": "2026-12-16T08:00:41Z",
-      "body": "## GGID Track 1.0.53\n\n- Status kendaraan: kendaraan yang mesinnya hidup tapi diam (0 km/h) sekarang tampil Idle (oranye), bukan Bergerak (hijau). Beberapa GPS tracker, misalnya Teltonika, menganggap getaran mesin sebagai gerakan; sekarang kendaraan baru dianggap Bergerak kalau kecepatannya mencapai batas yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.53.apk",
