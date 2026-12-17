@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.54",
+      "published_at": "2026-12-17T13:02:03Z",
+      "body": "## GGID Track 1.0.54\n\n- Dukungan dashcam Jimi JC400: live dan rekaman kartu SD bisa dibuka dari tombol Kamera dan halaman Rekaman, sama seperti dashcam lain. Suara dan HD diatur admin per kendaraan, jadi tile JC400 tidak punya tombol Suara dan HD, tapi suara tetap bisa dibisukan atau dikecilkan di tile. Rekaman kartu SD diputar tanpa pengatur kecepatan dan tanpa geser waktu.\n- Rekaman kartu SD JC400: tombol Simpan 1 menit mengirim menit yang sedang ditonton ke tab Foto (kalau rekaman belum diputar, menit pertamanya). Kamera butuh sampai 1,5 menit untuk mengirimnya, jadi biarkan layar tetap terbuka.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.54.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.53",
       "published_at": "2026-12-16T08:00:41Z",
       "body": "## GGID Track 1.0.53\n\n- Status kendaraan: kendaraan yang mesinnya hidup tapi diam (0 km/h) sekarang tampil Idle (oranye), bukan Bergerak (hijau). Beberapa GPS tracker, misalnya Teltonika, menganggap getaran mesin sebagai gerakan; sekarang kendaraan baru dianggap Bergerak kalau kecepatannya mencapai batas yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.51",
       "published_at": "2026-12-16T04:55:57Z",
-      "body": "## GGID Track 1.0.51\n\n- Live dashcam: kalau dashcam lama tidak dipakai, percobaan pertama sering ditolak karena koneksinya perlu disambung ulang. Sekarang aplikasi mencoba lagi sendiri beberapa detik kemudian, jadi Anda tidak perlu menekan Coba lagi.\n- Peta: tempat (marker, rute, zona) tidak lagi tampil saat aplikasi dibuka. Tekan tombol bendera di peta untuk menampilkannya; pilihan Anda tetap tersimpan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.51.apk",
