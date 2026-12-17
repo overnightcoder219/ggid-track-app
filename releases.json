@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.57",
+      "published_at": "2026-12-17T19:12:56Z",
+      "body": "## GGID Track 1.0.57\n\n- Tombol Telepon di Live kini bisa dipakai: tekan untuk menelepon pengemudi lewat internet, langsung dari tile dashcam. Selama telepon berjalan, bar di tile menampilkan lama telepon serta tombol bisukan mikrofon, speaker atau earpiece, dan tutup telepon.\n- Telepon hanya untuk dashcam JT1078. Dashcam Jimi JC400 tidak bisa ditelepon.\n- Admin harus mengizinkan bicara dan telepon di kendaraan itu dulu. Kalau belum, tombol Telepon menjelaskan alasannya.\n- Suara pengemudi keluar dari speaker ponsel. Ketuk ikon speaker untuk pindah ke earpiece, lalu dekatkan ponsel ke telinga.\n- Telepon ditutup kalau aplikasi ditinggalkan ke latar belakang, misalnya saat membuka aplikasi lain atau mematikan layar.\n- Kalau kendaraan sedang ditelepon orang lain, tile menampilkan namanya, dan Mic serta Telepon menunggu sampai telepon itu selesai.\n- Telepon memakai data SIM kendaraan, sekitar 0,75 MB per menit (perkiraan). Kalau tidak ada orang lain yang menonton kamera itu, telepon hanya membawa suara dan gambar di tile berhenti sampai telepon selesai. Perkiraan pemakaian tampil di bawah tile selama telepon.\n- Sub akun hanya bisa menelepon kalau hak Telepon diberikan.\n- Ukuran unduhan aplikasi bertambah sekitar 6–7 MB (perkiraan) untuk komponen telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.57.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.56",
       "published_at": "2026-12-17T19:01:26Z",
       "body": "## GGID Track 1.0.56\n\n- Ikon kendaraan di semua peta kini lebih besar dan ada pilihan Sangat besar.\n- Ukuran ikon bisa Anda pilih sendiri di Akun → Peta → Ukuran ikon kendaraan. Pilih Ikuti bawaan kalau ingin memakai ukuran yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.54",
       "published_at": "2026-12-17T13:02:03Z",
-      "body": "## GGID Track 1.0.54\n\n- Dukungan dashcam Jimi JC400: live dan rekaman kartu SD bisa dibuka dari tombol Kamera dan halaman Rekaman, sama seperti dashcam lain. Suara dan HD diatur admin per kendaraan, jadi tile JC400 tidak punya tombol Suara dan HD, tapi suara tetap bisa dibisukan atau dikecilkan di tile. Rekaman kartu SD diputar tanpa pengatur kecepatan dan tanpa geser waktu.\n- Rekaman kartu SD JC400: tombol Simpan 1 menit mengirim menit yang sedang ditonton ke tab Foto (kalau rekaman belum diputar, menit pertamanya). Kamera butuh sampai 1,5 menit untuk mengirimnya, jadi biarkan layar tetap terbuka.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.54.apk",
