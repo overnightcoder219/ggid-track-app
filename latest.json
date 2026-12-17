@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.55",
-  "versionCode": 1000055,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.55/GGID-Track-1.0.55.apk",
-  "sha256": "9d244c864587a9813bfd9c5696be0231cc8e3f9e8365f1a1c3fd7425d2b2b1ac",
-  "notes": "• Kamera Live di web dirapikan: semua tombol ada di atas gambar dan hanya berisi ikon, namanya muncul saat kursor diarahkan. Ada pilihan tampilan (1 besar, 2 berdampingan, Semua), Putar semua, Hentikan semua, dan kartu ringkasan kendaraan.\n• Kartu ringkasan menampilkan kuota video bulan ini. Di aplikasi, kontrol di atas gambar tampil dan hilang saat gambar diketuk.\n• Web kini bisa mengirim pesan suara ke pengemudi: tahan tombol Mic, lalu lepas untuk mengirim. Tombol Telepon sudah ada tetapi baru menampilkan Segera hadir.\n• Di aplikasi, Mic dan Telepon kini tampil di setiap tile dashcam. Kalau belum bisa dipakai, ada penjelasannya.\n• Perkiraan pemakaian data kini diberi catatan bahwa pemakaian sebenarnya bisa berbeda, dan BBM di Riwayat ditandai sebagai perkiraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.56",
+  "versionCode": 1000056,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.56/GGID-Track-1.0.56.apk",
+  "sha256": "a0987a38cbdfba9a23856556fb7cb399ddb87183e695572b7dba2e6b8d2f0182",
+  "notes": "• Ikon kendaraan di semua peta kini lebih besar dan ada pilihan Sangat besar.\n• Ukuran ikon bisa Anda pilih sendiri di Akun → Peta → Ukuran ikon kendaraan. Pilih Ikuti bawaan kalau ingin memakai ukuran yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
