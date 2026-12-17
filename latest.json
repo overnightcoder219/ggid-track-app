@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.54",
-  "versionCode": 1000054,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.54/GGID-Track-1.0.54.apk",
-  "sha256": "69e88d23d4712fb355cb294b517e56a45cc7885896ecea3cc1dafc95b1c7f63c",
-  "notes": "• Dukungan dashcam Jimi JC400: live dan rekaman kartu SD bisa dibuka dari tombol Kamera dan halaman Rekaman, sama seperti dashcam lain. Suara dan HD diatur admin per kendaraan, jadi tile JC400 tidak punya tombol Suara dan HD, tapi suara tetap bisa dibisukan atau dikecilkan di tile. Rekaman kartu SD diputar tanpa pengatur kecepatan dan tanpa geser waktu.\n• Rekaman kartu SD JC400: tombol Simpan 1 menit mengirim menit yang sedang ditonton ke tab Foto (kalau rekaman belum diputar, menit pertamanya). Kamera butuh sampai 1,5 menit untuk mengirimnya, jadi biarkan layar tetap terbuka.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.55",
+  "versionCode": 1000055,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.55/GGID-Track-1.0.55.apk",
+  "sha256": "9d244c864587a9813bfd9c5696be0231cc8e3f9e8365f1a1c3fd7425d2b2b1ac",
+  "notes": "• Kamera Live di web dirapikan: semua tombol ada di atas gambar dan hanya berisi ikon, namanya muncul saat kursor diarahkan. Ada pilihan tampilan (1 besar, 2 berdampingan, Semua), Putar semua, Hentikan semua, dan kartu ringkasan kendaraan.\n• Kartu ringkasan menampilkan kuota video bulan ini. Di aplikasi, kontrol di atas gambar tampil dan hilang saat gambar diketuk.\n• Web kini bisa mengirim pesan suara ke pengemudi: tahan tombol Mic, lalu lepas untuk mengirim. Tombol Telepon sudah ada tetapi baru menampilkan Segera hadir.\n• Di aplikasi, Mic dan Telepon kini tampil di setiap tile dashcam. Kalau belum bisa dipakai, ada penjelasannya.\n• Perkiraan pemakaian data kini diberi catatan bahwa pemakaian sebenarnya bisa berbeda, dan BBM di Riwayat ditandai sebagai perkiraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
