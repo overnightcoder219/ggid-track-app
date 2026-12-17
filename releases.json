@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.58",
+      "published_at": "2026-12-17T20:09:44Z",
+      "body": "## GGID Track 1.0.58\n\n- Selama telepon, gambar di tile tetap tampil. Sebelumnya gambar dimatikan saat telepon, dan sebagian dashcam memutus sambungan karena itu sehingga telepon ikut tertutup.\n- Perkiraan data di bawah tile selama telepon kini sesuai kenyataan: kuota video live ditambah sekitar 0,75 MB per menit untuk telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.58.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.57",
       "published_at": "2026-12-17T19:12:56Z",
       "body": "## GGID Track 1.0.57\n\n- Tombol Telepon di Live kini bisa dipakai: tekan untuk menelepon pengemudi lewat internet, langsung dari tile dashcam. Selama telepon berjalan, bar di tile menampilkan lama telepon serta tombol bisukan mikrofon, speaker atau earpiece, dan tutup telepon.\n- Telepon hanya untuk dashcam JT1078. Dashcam Jimi JC400 tidak bisa ditelepon.\n- Admin harus mengizinkan bicara dan telepon di kendaraan itu dulu. Kalau belum, tombol Telepon menjelaskan alasannya.\n- Suara pengemudi keluar dari speaker ponsel. Ketuk ikon speaker untuk pindah ke earpiece, lalu dekatkan ponsel ke telinga.\n- Telepon ditutup kalau aplikasi ditinggalkan ke latar belakang, misalnya saat membuka aplikasi lain atau mematikan layar.\n- Kalau kendaraan sedang ditelepon orang lain, tile menampilkan namanya, dan Mic serta Telepon menunggu sampai telepon itu selesai.\n- Telepon memakai data SIM kendaraan, sekitar 0,75 MB per menit (perkiraan). Kalau tidak ada orang lain yang menonton kamera itu, telepon hanya membawa suara dan gambar di tile berhenti sampai telepon selesai. Perkiraan pemakaian tampil di bawah tile selama telepon.\n- Sub akun hanya bisa menelepon kalau hak Telepon diberikan.\n- Ukuran unduhan aplikasi bertambah sekitar 6–7 MB (perkiraan) untuk komponen telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.57.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -18,14 +29,14 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.56.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
     {
       "tag_name": "v1.0.55",
       "published_at": "2026-12-17T15:20:43Z",
-      "body": "## GGID Track 1.0.55\n\n- Kamera Live di web dirapikan: semua tombol ada di atas gambar dan hanya berisi ikon, namanya muncul saat kursor diarahkan. Ada pilihan tampilan (1 besar, 2 berdampingan, Semua), Putar semua, Hentikan semua, dan kartu ringkasan kendaraan.\n- Kartu ringkasan menampilkan kuota video bulan ini. Di aplikasi, kontrol di atas gambar tampil dan hilang saat gambar diketuk.\n- Web kini bisa mengirim pesan suara ke pengemudi: tahan tombol Mic, lalu lepas untuk mengirim. Tombol Telepon sudah ada tetapi baru menampilkan Segera hadir.\n- Di aplikasi, Mic dan Telepon kini tampil di setiap tile dashcam. Kalau belum bisa dipakai, ada penjelasannya.\n- Perkiraan pemakaian data kini diberi catatan bahwa pemakaian sebenarnya bisa berbeda, dan BBM di Riwayat ditandai sebagai perkiraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.55.apk",
