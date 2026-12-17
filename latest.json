@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.57",
-  "versionCode": 1000057,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.57/GGID-Track-1.0.57.apk",
-  "sha256": "accf6dd1ddd4c259f87e0b7161fa9ad258bbd5dfc5874290746155e6ad96fcef",
-  "notes": "• Tombol Telepon di Live kini bisa dipakai: tekan untuk menelepon pengemudi lewat internet, langsung dari tile dashcam. Selama telepon berjalan, bar di tile menampilkan lama telepon serta tombol bisukan mikrofon, speaker atau earpiece, dan tutup telepon.\n• Telepon hanya untuk dashcam JT1078. Dashcam Jimi JC400 tidak bisa ditelepon.\n• Admin harus mengizinkan bicara dan telepon di kendaraan itu dulu. Kalau belum, tombol Telepon menjelaskan alasannya.\n• Suara pengemudi keluar dari speaker ponsel. Ketuk ikon speaker untuk pindah ke earpiece, lalu dekatkan ponsel ke telinga.\n• Telepon ditutup kalau aplikasi ditinggalkan ke latar belakang, misalnya saat membuka aplikasi lain atau mematikan layar.\n• Kalau kendaraan sedang ditelepon orang lain, tile menampilkan namanya, dan Mic serta Telepon menunggu sampai telepon itu selesai.\n• Telepon memakai data SIM kendaraan, sekitar 0,75 MB per menit (perkiraan). Kalau tidak ada orang lain yang menonton kamera itu, telepon hanya membawa suara dan gambar di tile berhenti sampai telepon selesai. Perkiraan pemakaian tampil di bawah tile selama telepon.\n• Sub akun hanya bisa menelepon kalau hak Telepon diberikan.\n• Ukuran unduhan aplikasi bertambah sekitar 6–7 MB (perkiraan) untuk komponen telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.58",
+  "versionCode": 1000058,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.58/GGID-Track-1.0.58.apk",
+  "sha256": "7c80c9260fd5eec87e49cd29699c1f3d195aeade0c09e95fa9e4c03b4bac5f8a",
+  "notes": "• Selama telepon, gambar di tile tetap tampil. Sebelumnya gambar dimatikan saat telepon, dan sebagian dashcam memutus sambungan karena itu sehingga telepon ikut tertutup.\n• Perkiraan data di bawah tile selama telepon kini sesuai kenyataan: kuota video live ditambah sekitar 0,75 MB per menit untuk telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
