@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.59",
+      "published_at": "2026-12-18T04:52:57Z",
+      "body": "## GGID Track 1.0.59\n\n- Dashcam JC400 kini punya tombol HD/SD di gambar selama video tayang. Menekannya mengganti kualitas untuk semua yang menonton kendaraan itu; gambar hilang beberapa detik lalu kembali sendiri.\n- HD di JC400 hanya untuk satu kamera. Kalau kamera depan dan dalam tayang bersama, video memakai SD.\n- Kalau JC400 tidak mengirim gambar dalam HD, video pindah ke SD sendiri dan catatan di bawah gambar memberi tahu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.59.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.58",
       "published_at": "2026-12-17T20:09:44Z",
       "body": "## GGID Track 1.0.58\n\n- Selama telepon, gambar di tile tetap tampil. Sebelumnya gambar dimatikan saat telepon, dan sebagian dashcam memutus sambungan karena itu sehingga telepon ikut tertutup.\n- Perkiraan data di bawah tile selama telepon kini sesuai kenyataan: kuota video live ditambah sekitar 0,75 MB per menit untuk telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.58.apk",
-          "download_count": 1
+          "download_count": 5
         }
       ]
     },
@@ -18,14 +29,14 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.57.apk",
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
     {
       "tag_name": "v1.0.56",
       "published_at": "2026-12-17T19:01:26Z",
-      "body": "## GGID Track 1.0.56\n\n- Ikon kendaraan di semua peta kini lebih besar dan ada pilihan Sangat besar.\n- Ukuran ikon bisa Anda pilih sendiri di Akun → Peta → Ukuran ikon kendaraan. Pilih Ikuti bawaan kalau ingin memakai ukuran yang diatur admin.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.56.apk",
