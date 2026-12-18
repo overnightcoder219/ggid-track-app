@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.60",
+      "published_at": "2026-12-18T08:47:00Z",
+      "body": "## GGID Track 1.0.60\n\n- Semua video di aplikasi kini bisa diperbesar sampai 4×: video langsung, rekaman kartu SD, dan klip di Galeri. Cubit dengan dua jari untuk memperbesar, lalu geser dengan satu jari untuk melihat bagian lain. Ketuk dua kali untuk 2×, ketuk dua kali lagi untuk kembali.\n- Selama gambar diperbesar, tombol kecil \"2× ✕\" muncul di atas gambar. Tekan untuk kembali ke ukuran awal. Ukuran juga kembali sendiri saat video ditutup, berganti, atau keluar dari layar penuh.\n- Di klip Galeri, tombol putar bawaan disembunyikan selama gambar diperbesar dan muncul lagi setelah kembali ke ukuran awal.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.60.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.59",
       "published_at": "2026-12-18T04:52:57Z",
       "body": "## GGID Track 1.0.59\n\n- Dashcam JC400 kini punya tombol HD/SD di gambar selama video tayang. Menekannya mengganti kualitas untuk semua yang menonton kendaraan itu; gambar hilang beberapa detik lalu kembali sendiri.\n- HD di JC400 hanya untuk satu kamera. Kalau kamera depan dan dalam tayang bersama, video memakai SD.\n- Kalau JC400 tidak mengirim gambar dalam HD, video pindah ke SD sendiri dan catatan di bawah gambar memberi tahu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.57",
       "published_at": "2026-12-17T19:12:56Z",
-      "body": "## GGID Track 1.0.57\n\n- Tombol Telepon di Live kini bisa dipakai: tekan untuk menelepon pengemudi lewat internet, langsung dari tile dashcam. Selama telepon berjalan, bar di tile menampilkan lama telepon serta tombol bisukan mikrofon, speaker atau earpiece, dan tutup telepon.\n- Telepon hanya untuk dashcam JT1078. Dashcam Jimi JC400 tidak bisa ditelepon.\n- Admin harus mengizinkan bicara dan telepon di kendaraan itu dulu. Kalau belum, tombol Telepon menjelaskan alasannya.\n- Suara pengemudi keluar dari speaker ponsel. Ketuk ikon speaker untuk pindah ke earpiece, lalu dekatkan ponsel ke telinga.\n- Telepon ditutup kalau aplikasi ditinggalkan ke latar belakang, misalnya saat membuka aplikasi lain atau mematikan layar.\n- Kalau kendaraan sedang ditelepon orang lain, tile menampilkan namanya, dan Mic serta Telepon menunggu sampai telepon itu selesai.\n- Telepon memakai data SIM kendaraan, sekitar 0,75 MB per menit (perkiraan). Kalau tidak ada orang lain yang menonton kamera itu, telepon hanya membawa suara dan gambar di tile berhenti sampai telepon selesai. Perkiraan pemakaian tampil di bawah tile selama telepon.\n- Sub akun hanya bisa menelepon kalau hak Telepon diberikan.\n- Ukuran unduhan aplikasi bertambah sekitar 6–7 MB (perkiraan) untuk komponen telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.57.apk",
