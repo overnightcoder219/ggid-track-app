@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.60",
-  "versionCode": 1000060,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.60/GGID-Track-1.0.60.apk",
-  "sha256": "2f60f14afa75ea22c84c650d889e887205639d0198c5affb7288ed8e96ffc6ef",
-  "notes": "• Semua video di aplikasi kini bisa diperbesar sampai 4×: video langsung, rekaman kartu SD, dan klip di Galeri. Cubit dengan dua jari untuk memperbesar, lalu geser dengan satu jari untuk melihat bagian lain. Ketuk dua kali untuk 2×, ketuk dua kali lagi untuk kembali.\n• Selama gambar diperbesar, tombol kecil \"2× ✕\" muncul di atas gambar. Tekan untuk kembali ke ukuran awal. Ukuran juga kembali sendiri saat video ditutup, berganti, atau keluar dari layar penuh.\n• Di klip Galeri, tombol putar bawaan disembunyikan selama gambar diperbesar dan muncul lagi setelah kembali ke ukuran awal.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.61",
+  "versionCode": 1000061,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.61/GGID-Track-1.0.61.apk",
+  "sha256": "7f7981cb57328af1a7111c59fc5af463d566607fb1d7a59f14fcfe0e0a8bf431",
+  "notes": "• Live JC400 kini membuka kamera depan dan kamera kabin bersamaan. Sebelumnya kamera kabin dibuka setelah kamera depan tayang, dan pada sebagian unit JC400 hal itu membuat video berhenti sampai alat di-restart.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
