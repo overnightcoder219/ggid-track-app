@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.58",
-  "versionCode": 1000058,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.58/GGID-Track-1.0.58.apk",
-  "sha256": "7c80c9260fd5eec87e49cd29699c1f3d195aeade0c09e95fa9e4c03b4bac5f8a",
-  "notes": "• Selama telepon, gambar di tile tetap tampil. Sebelumnya gambar dimatikan saat telepon, dan sebagian dashcam memutus sambungan karena itu sehingga telepon ikut tertutup.\n• Perkiraan data di bawah tile selama telepon kini sesuai kenyataan: kuota video live ditambah sekitar 0,75 MB per menit untuk telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.59",
+  "versionCode": 1000059,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.59/GGID-Track-1.0.59.apk",
+  "sha256": "ccc37c5ebe9448b9583a16063d9afaaa77459efce14f0dcf4c9ce1484964ac95",
+  "notes": "• Dashcam JC400 kini punya tombol HD/SD di gambar selama video tayang. Menekannya mengganti kualitas untuk semua yang menonton kendaraan itu; gambar hilang beberapa detik lalu kembali sendiri.\n• HD di JC400 hanya untuk satu kamera. Kalau kamera depan dan dalam tayang bersama, video memakai SD.\n• Kalau JC400 tidak mengirim gambar dalam HD, video pindah ke SD sendiri dan catatan di bawah gambar memberi tahu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
