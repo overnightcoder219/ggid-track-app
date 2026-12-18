@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.61",
+      "published_at": "2026-12-18T15:58:57Z",
+      "body": "## GGID Track 1.0.61\n\n- Live JC400 kini membuka kamera depan dan kamera kabin bersamaan. Sebelumnya kamera kabin dibuka setelah kamera depan tayang, dan pada sebagian unit JC400 hal itu membuat video berhenti sampai alat di-restart.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.61.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.60",
       "published_at": "2026-12-18T08:47:00Z",
       "body": "## GGID Track 1.0.60\n\n- Semua video di aplikasi kini bisa diperbesar sampai 4×: video langsung, rekaman kartu SD, dan klip di Galeri. Cubit dengan dua jari untuk memperbesar, lalu geser dengan satu jari untuk melihat bagian lain. Ketuk dua kali untuk 2×, ketuk dua kali lagi untuk kembali.\n- Selama gambar diperbesar, tombol kecil \"2× ✕\" muncul di atas gambar. Tekan untuk kembali ke ukuran awal. Ukuran juga kembali sendiri saat video ditutup, berganti, atau keluar dari layar penuh.\n- Di klip Galeri, tombol putar bawaan disembunyikan selama gambar diperbesar dan muncul lagi setelah kembali ke ukuran awal.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.60.apk",
-          "download_count": 3
+          "download_count": 4
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.58",
       "published_at": "2026-12-17T20:09:44Z",
-      "body": "## GGID Track 1.0.58\n\n- Selama telepon, gambar di tile tetap tampil. Sebelumnya gambar dimatikan saat telepon, dan sebagian dashcam memutus sambungan karena itu sehingga telepon ikut tertutup.\n- Perkiraan data di bawah tile selama telepon kini sesuai kenyataan: kuota video live ditambah sekitar 0,75 MB per menit untuk telepon.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.58.apk",
