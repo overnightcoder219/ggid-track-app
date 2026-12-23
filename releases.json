@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.63",
+      "published_at": "2026-12-23T18:35:00Z",
+      "body": "## GGID Track 1.0.63\n\n- Tombol Pas semua di peta Live kini membingkai kendaraan yang tampil di daftar, mengikuti filter, chip status, kendaraan yang disembunyikan, dan Cari di area. Sebelumnya tombol ini membingkai semua kendaraan di akun, jadi dengan filter peta seolah tidak bergerak. Peta saat pertama dibuka juga mengikuti aturan yang sama.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.63.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.62",
       "published_at": "2026-12-23T18:02:50Z",
       "body": "## GGID Track 1.0.62\n\n- Riwayat kini memuat per hari sampai batas akun Anda. Bila periodenya terlalu padat, aplikasi menulis sampai jam berapa rute ditampilkan dan menawarkan Lanjutkan dari sini.\n- Tempat berhenti diberi nomor, sama di peta dan di daftar. Daftar perjalanan dan berhenti bisa dibuka dan ditutup, dan Berhenti minimal langsung menyaring tanpa memuat ulang.\n- Riwayat kini bisa memuat periode sampai 31 hari (sebelumnya 7 hari), atau sesuai batas paket Anda.\n- Tombol Lapisan di Riwayat menyalakan Rute, Berhenti, Kejadian (dengan pilihan jenis), Perilaku berkendara, Zona dan Tempat. Pilihan Anda diingat di HP.\n- Peta Live memakai pilihan yang sama dengan web. Kendaraan bisa disematkan di atas daftar atau disembunyikan dari peta lewat panel kendaraan, dan pilihan itu tersimpan di akun Anda.\n- Label di atas kendaraan kini mengikuti pilihan admin, biasanya nama dan kecepatan (sebelumnya hanya nama). Ubah di Akun › Tampilan › Label kendaraan. Kalau terlalu banyak kendaraan di layar, label disembunyikan sampai peta diperbesar.\n- Atur panel di panel kendaraan memilih baris yang tampil dan urutannya. Ketuk Koordinat untuk beralih ke derajat, menit, detik.\n- Di Alat peta, Cari di area layar ini mendaftar kendaraan di bagian peta yang sedang terlihat.\n- Paket bukti kini ada di aplikasi (Akun → Paket bukti): lihat daftar dan isi paket, buka foto dan klip, unduh zip, dan bagikan tautan lewat menu berbagi HP. Membuat dan mengubah paket tetap di web.\n- Ringkasan kini ada di aplikasi (Akun → Ringkasan): tab Perangkat, Perjalanan dan Peringatan untuk hari ini, kemarin atau beberapa hari terakhir.\n- Mengetuk notifikasi alarm dari dashcam kini membuka layar Live kendaraan itu. Video baru tayang setelah Anda menekan Putar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.62.apk",
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.60",
       "published_at": "2026-12-18T08:47:00Z",
-      "body": "## GGID Track 1.0.60\n\n- Semua video di aplikasi kini bisa diperbesar sampai 4×: video langsung, rekaman kartu SD, dan klip di Galeri. Cubit dengan dua jari untuk memperbesar, lalu geser dengan satu jari untuk melihat bagian lain. Ketuk dua kali untuk 2×, ketuk dua kali lagi untuk kembali.\n- Selama gambar diperbesar, tombol kecil \"2× ✕\" muncul di atas gambar. Tekan untuk kembali ke ukuran awal. Ukuran juga kembali sendiri saat video ditutup, berganti, atau keluar dari layar penuh.\n- Di klip Galeri, tombol putar bawaan disembunyikan selama gambar diperbesar dan muncul lagi setelah kembali ke ukuran awal.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.60.apk",
