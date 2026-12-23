@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.62",
+      "published_at": "2026-12-23T18:02:50Z",
+      "body": "## GGID Track 1.0.62\n\n- Riwayat kini memuat per hari sampai batas akun Anda. Bila periodenya terlalu padat, aplikasi menulis sampai jam berapa rute ditampilkan dan menawarkan Lanjutkan dari sini.\n- Tempat berhenti diberi nomor, sama di peta dan di daftar. Daftar perjalanan dan berhenti bisa dibuka dan ditutup, dan Berhenti minimal langsung menyaring tanpa memuat ulang.\n- Riwayat kini bisa memuat periode sampai 31 hari (sebelumnya 7 hari), atau sesuai batas paket Anda.\n- Tombol Lapisan di Riwayat menyalakan Rute, Berhenti, Kejadian (dengan pilihan jenis), Perilaku berkendara, Zona dan Tempat. Pilihan Anda diingat di HP.\n- Peta Live memakai pilihan yang sama dengan web. Kendaraan bisa disematkan di atas daftar atau disembunyikan dari peta lewat panel kendaraan, dan pilihan itu tersimpan di akun Anda.\n- Label di atas kendaraan kini mengikuti pilihan admin, biasanya nama dan kecepatan (sebelumnya hanya nama). Ubah di Akun › Tampilan › Label kendaraan. Kalau terlalu banyak kendaraan di layar, label disembunyikan sampai peta diperbesar.\n- Atur panel di panel kendaraan memilih baris yang tampil dan urutannya. Ketuk Koordinat untuk beralih ke derajat, menit, detik.\n- Di Alat peta, Cari di area layar ini mendaftar kendaraan di bagian peta yang sedang terlihat.\n- Paket bukti kini ada di aplikasi (Akun → Paket bukti): lihat daftar dan isi paket, buka foto dan klip, unduh zip, dan bagikan tautan lewat menu berbagi HP. Membuat dan mengubah paket tetap di web.\n- Ringkasan kini ada di aplikasi (Akun → Ringkasan): tab Perangkat, Perjalanan dan Peringatan untuk hari ini, kemarin atau beberapa hari terakhir.\n- Mengetuk notifikasi alarm dari dashcam kini membuka layar Live kendaraan itu. Video baru tayang setelah Anda menekan Putar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.62.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.61",
       "published_at": "2026-12-18T15:58:57Z",
       "body": "## GGID Track 1.0.61\n\n- Live JC400 kini membuka kamera depan dan kamera kabin bersamaan. Sebelumnya kamera kabin dibuka setelah kamera depan tayang, dan pada sebagian unit JC400 hal itu membuat video berhenti sampai alat di-restart.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.59",
       "published_at": "2026-12-18T04:52:57Z",
-      "body": "## GGID Track 1.0.59\n\n- Dashcam JC400 kini punya tombol HD/SD di gambar selama video tayang. Menekannya mengganti kualitas untuk semua yang menonton kendaraan itu; gambar hilang beberapa detik lalu kembali sendiri.\n- HD di JC400 hanya untuk satu kamera. Kalau kamera depan dan dalam tayang bersama, video memakai SD.\n- Kalau JC400 tidak mengirim gambar dalam HD, video pindah ke SD sendiri dan catatan di bawah gambar memberi tahu.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.59.apk",
