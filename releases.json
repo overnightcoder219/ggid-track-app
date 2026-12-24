@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.64",
+      "published_at": "2026-12-24T02:36:58Z",
+      "body": "## GGID Track 1.0.64\n\n- Aplikasi siap untuk bicara dua arah di dashcam JC400. Tombol Mic aktif di JC400 yang sudah disiapkan admin SentraGPS; JC400 lain tetap seperti sebelumnya, dengan keterangan yang lebih jelas saat tombolnya ditekan.\n- Telepon ke dashcam JC400 tetap belum tersedia, dan keterangannya kini terpisah dari keterangan Mic.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.64.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.63",
       "published_at": "2026-12-23T18:35:00Z",
       "body": "## GGID Track 1.0.63\n\n- Tombol Pas semua di peta Live kini membingkai kendaraan yang tampil di daftar, mengikuti filter, chip status, kendaraan yang disembunyikan, dan Cari di area. Sebelumnya tombol ini membingkai semua kendaraan di akun, jadi dengan filter peta seolah tidak bergerak. Peta saat pertama dibuka juga mengikuti aturan yang sama.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.63.apk",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.61",
       "published_at": "2026-12-18T15:58:57Z",
-      "body": "## GGID Track 1.0.61\n\n- Live JC400 kini membuka kamera depan dan kamera kabin bersamaan. Sebelumnya kamera kabin dibuka setelah kamera depan tayang, dan pada sebagian unit JC400 hal itu membuat video berhenti sampai alat di-restart.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.61.apk",
