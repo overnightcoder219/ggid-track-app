@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.64",
-  "versionCode": 1000064,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.64/GGID-Track-1.0.64.apk",
-  "sha256": "0110737e841f0ddfd9fad2fb790b2cf03facf9b117af489b0645c101d4d16ba0",
-  "notes": "• Aplikasi siap untuk bicara dua arah di dashcam JC400. Tombol Mic aktif di JC400 yang sudah disiapkan admin SentraGPS; JC400 lain tetap seperti sebelumnya, dengan keterangan yang lebih jelas saat tombolnya ditekan.\n• Telepon ke dashcam JC400 tetap belum tersedia, dan keterangannya kini terpisah dari keterangan Mic.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.65",
+  "versionCode": 1000065,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.65/GGID-Track-1.0.65.apk",
+  "sha256": "7a1ff1218c05f2953519e10aa3f01406798e51044e8e34c953f5d4f5ffc3d90f",
+  "notes": "• Layar Live tidak lagi tertutup tulisan \"Memuat\" saat kamera baru dibuka. Setiap kamera menampilkan statusnya sendiri.\n• Kamera yang gagal dimuat bisa dicoba lagi sendiri-sendiri lewat tombol di kotaknya, tanpa menghentikan kamera lain.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
