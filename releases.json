@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.65",
+      "published_at": "2026-12-24T07:21:21Z",
+      "body": "## GGID Track 1.0.65\n\n- Layar Live tidak lagi tertutup tulisan \"Memuat\" saat kamera baru dibuka. Setiap kamera menampilkan statusnya sendiri.\n- Kamera yang gagal dimuat bisa dicoba lagi sendiri-sendiri lewat tombol di kotaknya, tanpa menghentikan kamera lain.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.65.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.64",
       "published_at": "2026-12-24T02:36:58Z",
       "body": "## GGID Track 1.0.64\n\n- Aplikasi siap untuk bicara dua arah di dashcam JC400. Tombol Mic aktif di JC400 yang sudah disiapkan admin SentraGPS; JC400 lain tetap seperti sebelumnya, dengan keterangan yang lebih jelas saat tombolnya ditekan.\n- Telepon ke dashcam JC400 tetap belum tersedia, dan keterangannya kini terpisah dari keterangan Mic.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.64.apk",
-          "download_count": 2
+          "download_count": 4
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.62",
       "published_at": "2026-12-23T18:02:50Z",
-      "body": "## GGID Track 1.0.62\n\n- Riwayat kini memuat per hari sampai batas akun Anda. Bila periodenya terlalu padat, aplikasi menulis sampai jam berapa rute ditampilkan dan menawarkan Lanjutkan dari sini.\n- Tempat berhenti diberi nomor, sama di peta dan di daftar. Daftar perjalanan dan berhenti bisa dibuka dan ditutup, dan Berhenti minimal langsung menyaring tanpa memuat ulang.\n- Riwayat kini bisa memuat periode sampai 31 hari (sebelumnya 7 hari), atau sesuai batas paket Anda.\n- Tombol Lapisan di Riwayat menyalakan Rute, Berhenti, Kejadian (dengan pilihan jenis), Perilaku berkendara, Zona dan Tempat. Pilihan Anda diingat di HP.\n- Peta Live memakai pilihan yang sama dengan web. Kendaraan bisa disematkan di atas daftar atau disembunyikan dari peta lewat panel kendaraan, dan pilihan itu tersimpan di akun Anda.\n- Label di atas kendaraan kini mengikuti pilihan admin, biasanya nama dan kecepatan (sebelumnya hanya nama). Ubah di Akun › Tampilan › Label kendaraan. Kalau terlalu banyak kendaraan di layar, label disembunyikan sampai peta diperbesar.\n- Atur panel di panel kendaraan memilih baris yang tampil dan urutannya. Ketuk Koordinat untuk beralih ke derajat, menit, detik.\n- Di Alat peta, Cari di area layar ini mendaftar kendaraan di bagian peta yang sedang terlihat.\n- Paket bukti kini ada di aplikasi (Akun → Paket bukti): lihat daftar dan isi paket, buka foto dan klip, unduh zip, dan bagikan tautan lewat menu berbagi HP. Membuat dan mengubah paket tetap di web.\n- Ringkasan kini ada di aplikasi (Akun → Ringkasan): tab Perangkat, Perjalanan dan Peringatan untuk hari ini, kemarin atau beberapa hari terakhir.\n- Mengetuk notifikasi alarm dari dashcam kini membuka layar Live kendaraan itu. Video baru tayang setelah Anda menekan Putar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.62.apk",
