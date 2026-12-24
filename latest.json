@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.65",
-  "versionCode": 1000065,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.65/GGID-Track-1.0.65.apk",
-  "sha256": "7a1ff1218c05f2953519e10aa3f01406798e51044e8e34c953f5d4f5ffc3d90f",
-  "notes": "• Layar Live tidak lagi tertutup tulisan \"Memuat\" saat kamera baru dibuka. Setiap kamera menampilkan statusnya sendiri.\n• Kamera yang gagal dimuat bisa dicoba lagi sendiri-sendiri lewat tombol di kotaknya, tanpa menghentikan kamera lain.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.66",
+  "versionCode": 1000066,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.66/GGID-Track-1.0.66.apk",
+  "sha256": "f5bbf0cda4b65bc5652b35a144cf05728986669d0ee2cdb64d19b560b2a7b78d",
+  "notes": "• Tombol Mic tidak lagi terlepas sendiri saat jari bergeser sedikit, misalnya di mobil yang sedang berjalan. Pesan suara terekam selama tombol ditahan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
