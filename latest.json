@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.75",
-  "versionCode": 1000075,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.75/GGID-Track-1.0.75.apk",
-  "sha256": "5747fbbf01e8053932edb0c526d86f77dfddf50a900eaef61300bb504722f15b",
-  "notes": "• Kendaraan yang parkir di titik yang sama sekarang bisa dibuka satu per satu. Ketuk lingkaran berisi angka, lalu ketuk \"Lihat detail\" pada kendaraan yang dicari.\n• Tombol \"Sebarkan di peta\" menampilkan ikon kendaraan di titik yang sama secara berdampingan, dengan garis ke lokasi sebenarnya. Ketuk peta untuk menyatukannya lagi. Paling banyak 12 kendaraan; lebih dari itu gunakan daftarnya.\n• Peta lebih jarang menggabungkan kendaraan: hanya yang ikonnya saling menutupi. Memilih ikon yang lebih kecil membuat lebih banyak kendaraan tampil sendiri.\n• Saat peta digeser atau di-zoom, kendaraan yang dipilih kembali ikut digabung seperti kendaraan lain. Detailnya tetap terbuka.\n• Angka odometer mengikuti koreksi yang disimpan di web, sehingga sama dengan dasbor kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.76",
+  "versionCode": 1000076,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.76/GGID-Track-1.0.76.apk",
+  "sha256": "353cde0f8d33fd5dd72028f58e06606a206c6bac3bee701429fa40613bdf993a",
+  "notes": "• Saat berhenti mengikuti kendaraan, detail kendaraannya ikut tertutup. Ini berlaku saat Anda menggeser atau zoom peta, atau menekan tombol Mengikuti.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
