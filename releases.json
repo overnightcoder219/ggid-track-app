@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.76",
+      "published_at": "2026-12-25T21:21:28Z",
+      "body": "## GGID Track 1.0.76\n\n- Saat berhenti mengikuti kendaraan, detail kendaraannya ikut tertutup. Ini berlaku saat Anda menggeser atau zoom peta, atau menekan tombol Mengikuti.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.76.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.75",
       "published_at": "2026-12-25T19:52:59Z",
       "body": "## GGID Track 1.0.75\n\n- Kendaraan yang parkir di titik yang sama sekarang bisa dibuka satu per satu. Ketuk lingkaran berisi angka, lalu ketuk \"Lihat detail\" pada kendaraan yang dicari.\n- Tombol \"Sebarkan di peta\" menampilkan ikon kendaraan di titik yang sama secara berdampingan, dengan garis ke lokasi sebenarnya. Ketuk peta untuk menyatukannya lagi. Paling banyak 12 kendaraan; lebih dari itu gunakan daftarnya.\n- Peta lebih jarang menggabungkan kendaraan: hanya yang ikonnya saling menutupi. Memilih ikon yang lebih kecil membuat lebih banyak kendaraan tampil sendiri.\n- Saat peta digeser atau di-zoom, kendaraan yang dipilih kembali ikut digabung seperti kendaraan lain. Detailnya tetap terbuka.\n- Angka odometer mengikuti koreksi yang disimpan di web, sehingga sama dengan dasbor kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.73",
       "published_at": "2026-12-25T19:16:42Z",
-      "body": "## GGID Track 1.0.73\n\n- Kendaraan yang offline atau posisinya sudah lama tidak lagi menampilkan kecepatan terakhir di peta dan detailnya, karena itu bukan kecepatan saat ini.\n- Halaman detail perangkat sekarang juga menulis status \"Posisi lama\", sama seperti peta dan web.\n- Status di tab Kendaraan sekarang sama dengan web. Kendaraan yang lama offline ditulis \"Offline\", bukan lagi \"Nonaktif\". Di filter, pilihannya menjadi \"Offline < 24 jam\" dan \"Offline > 24 jam\".\n- Kendaraan dengan \"Posisi lama\" ikut dihitung sebagai Bergerak di tab Kendaraan dan filternya, sama seperti di peta.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.73.apk",
