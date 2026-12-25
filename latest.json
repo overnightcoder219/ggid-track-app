@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.67",
-  "versionCode": 1000067,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.67/GGID-Track-1.0.67.apk",
-  "sha256": "a09a63c8b7e57adbf32465c3dbc62b9d96486ffdc369e842a058d910db7d77b2",
-  "notes": "• Peta menampilkan paling banyak 100 kendaraan sekaligus, supaya tetap lancar di HP lama. Kendaraan yang dipilih dan yang disematkan selalu tampil. Tekan Tampilkan semua kalau ingin melihat semuanya. Daftar kendaraan tetap lengkap.\n• Nama kendaraan di peta disembunyikan saat lebih dari 100 kendaraan terlihat. Perbesar peta atau pakai filter untuk memunculkannya lagi.\n• Jarak hari ini dihitung sejak pukul 00.00 menurut zona waktu akun Anda, tidak lagi selalu WIB.\n• Kendaraan yang Anda sembunyikan di peta muncul lagi saat aplikasi dibuka ulang, kecuali Anda memilih untuk mengingatnya di pengaturan tampilan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.68",
+  "versionCode": 1000068,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.68/GGID-Track-1.0.68.apk",
+  "sha256": "f5029e2247401c2cf90a95fa27dcba081fdd05a775369784429aae1bbaccda62",
+  "notes": "• Nama kendaraan di peta tidak lagi menumpuk. Nama yang akan menutupi nama lain disembunyikan dan muncul lagi saat peta diperbesar. Kendaraan yang dipilih dan yang disematkan didahulukan.\n• Tulisan menu bawah (Peta, Perangkat, Kejadian, Akun) tidak lagi terpotong di HP yang menyembunyikan garis gestur atau memakai ukuran huruf besar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
