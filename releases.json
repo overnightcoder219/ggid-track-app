@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.74",
+      "published_at": "2026-12-25T19:35:01Z",
+      "body": "## GGID Track 1.0.74\n\n- Label kendaraan di peta bisa menampilkan **Pelat nomor**. Pilih di Akun → Tampilan. Kendaraan yang pelatnya belum diisi memakai namanya.\n- Kalau memakai Google Maps, sekarang ada tombol **Tampilkan lalu lintas** di Alat peta untuk melihat jalan yang lancar dan yang padat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.74.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.73",
       "published_at": "2026-12-25T19:16:42Z",
       "body": "## GGID Track 1.0.73\n\n- Kendaraan yang offline atau posisinya sudah lama tidak lagi menampilkan kecepatan terakhir di peta dan detailnya, karena itu bukan kecepatan saat ini.\n- Halaman detail perangkat sekarang juga menulis status \"Posisi lama\", sama seperti peta dan web.\n- Status di tab Kendaraan sekarang sama dengan web. Kendaraan yang lama offline ditulis \"Offline\", bukan lagi \"Nonaktif\". Di filter, pilihannya menjadi \"Offline < 24 jam\" dan \"Offline > 24 jam\".\n- Kendaraan dengan \"Posisi lama\" ikut dihitung sebagai Bergerak di tab Kendaraan dan filternya, sama seperti di peta.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.73.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -18,14 +29,14 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.72.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
     {
       "tag_name": "v1.0.71",
       "published_at": "2026-12-25T18:45:01Z",
-      "body": "## GGID Track 1.0.71\n\n- Mic dan Telepon sekarang diatur terpisah. Di pengaturan dashcam (administrator) ada dua sakelar, **Izinkan Mic** dan **Izinkan Telepon**, jadi Telepon bisa dimatikan sementara Mic tetap nyala, atau sebaliknya.\n- Tombol Mic dan Telepon di Kamera Live mengikuti sakelar masing-masing. Yang dimatikan tidak tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.71.apk",
