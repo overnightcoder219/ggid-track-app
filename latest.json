@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.72",
-  "versionCode": 1000072,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.72/GGID-Track-1.0.72.apk",
-  "sha256": "0e5cf64e36ea4ceaa3a80c88a918c5eb93a8e6c012b89f0411d14349c6a9a47c",
-  "notes": "• Kendaraan yang berdekatan di peta sekarang digabung menjadi satu lingkaran berisi jumlahnya. Ketuk lingkaran untuk melihat daftar kendaraannya, lalu ketuk salah satu untuk membukanya. Perbesar peta dan lingkarannya terpecah menjadi kendaraan satu per satu.\n• Tidak ingin digabung? Buka Alat peta dan ketuk tombol kotak-kotak untuk mematikannya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.73",
+  "versionCode": 1000073,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.73/GGID-Track-1.0.73.apk",
+  "sha256": "693f98ae94ef2e584611c4039b0fba52fc068f1ad059f85a71fc2e406dda8ba3",
+  "notes": "• Kendaraan yang offline atau posisinya sudah lama tidak lagi menampilkan kecepatan terakhir di peta dan detailnya, karena itu bukan kecepatan saat ini.\n• Halaman detail perangkat sekarang juga menulis status \"Posisi lama\", sama seperti peta dan web.\n• Status di tab Kendaraan sekarang sama dengan web. Kendaraan yang lama offline ditulis \"Offline\", bukan lagi \"Nonaktif\". Di filter, pilihannya menjadi \"Offline < 24 jam\" dan \"Offline > 24 jam\".\n• Kendaraan dengan \"Posisi lama\" ikut dihitung sebagai Bergerak di tab Kendaraan dan filternya, sama seperti di peta.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
