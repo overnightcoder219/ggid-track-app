@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.69",
-  "versionCode": 1000069,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.69/GGID-Track-1.0.69.apk",
-  "sha256": "2bbe87bd1bc5f03ae24e9543237221b67facd86a7f56a2323d77a688c9967dbe",
-  "notes": "• Status Mic sekarang tampil di atas gambar, juga di layar penuh: \"Berbicara\" dengan hitungan detik selama tombol ditahan, lalu \"Mengirim…\", lalu \"Terkirim\" atau alasan kalau gagal.\n• Tombol Mic dan Telepon hanya tampil kalau memang bisa dipakai di kendaraan itu. Kalau admin mematikan interkom, Telepon belum aktif, atau akun Anda tidak punya hak telepon, tombolnya tidak ditampilkan. Kedua tombol muncul setelah video tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.70",
+  "versionCode": 1000070,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.70/GGID-Track-1.0.70.apk",
+  "sha256": "9ab4e77ca76ffa10df9edffbb8b51bab2dde15c7c255c70fff171391d8a603e3",
+  "notes": "• Kendaraan di peta sekarang digambar tampak dari atas, sama seperti di web: mobil, van, truk, bus, motor, atau kapal sesuai jenisnya. Warnanya mengikuti status dan gambarnya berputar mengikuti arah jalan. Kendaraan yang punya ikon unggahan tetap memakai ikonnya.\n• Ikon unggahan di daftar kendaraan dan daftar Perangkat tidak lagi tampil kecil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
