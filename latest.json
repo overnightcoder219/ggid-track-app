@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.71",
-  "versionCode": 1000071,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.71/GGID-Track-1.0.71.apk",
-  "sha256": "d476c9d843a4feb3403613025d17efd327f84c978a735a78ee2de61002823e34",
-  "notes": "• Mic dan Telepon sekarang diatur terpisah. Di pengaturan dashcam (administrator) ada dua sakelar, Izinkan Mic dan Izinkan Telepon, jadi Telepon bisa dimatikan sementara Mic tetap nyala, atau sebaliknya.\n• Tombol Mic dan Telepon di Kamera Live mengikuti sakelar masing-masing. Yang dimatikan tidak tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.72",
+  "versionCode": 1000072,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.72/GGID-Track-1.0.72.apk",
+  "sha256": "0e5cf64e36ea4ceaa3a80c88a918c5eb93a8e6c012b89f0411d14349c6a9a47c",
+  "notes": "• Kendaraan yang berdekatan di peta sekarang digabung menjadi satu lingkaran berisi jumlahnya. Ketuk lingkaran untuk melihat daftar kendaraannya, lalu ketuk salah satu untuk membukanya. Perbesar peta dan lingkarannya terpecah menjadi kendaraan satu per satu.\n• Tidak ingin digabung? Buka Alat peta dan ketuk tombol kotak-kotak untuk mematikannya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
