@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.69",
+      "published_at": "2026-12-25T16:43:05Z",
+      "body": "## GGID Track 1.0.69\n\n- Status Mic sekarang tampil di atas gambar, juga di layar penuh: \"Berbicara\" dengan hitungan detik selama tombol ditahan, lalu \"Mengirim…\", lalu \"Terkirim\" atau alasan kalau gagal.\n- Tombol Mic dan Telepon hanya tampil kalau memang bisa dipakai di kendaraan itu. Kalau admin mematikan interkom, Telepon belum aktif, atau akun Anda tidak punya hak telepon, tombolnya tidak ditampilkan. Kedua tombol muncul setelah video tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.69.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.68",
       "published_at": "2026-12-25T05:16:06Z",
       "body": "## GGID Track 1.0.68\n\n- Nama kendaraan di peta tidak lagi menumpuk. Nama yang akan menutupi nama lain disembunyikan dan muncul lagi saat peta diperbesar. Kendaraan yang dipilih dan yang disematkan didahulukan.\n- Tulisan menu bawah (Peta, Perangkat, Kejadian, Akun) tidak lagi terpotong di HP yang menyembunyikan garis gestur atau memakai ukuran huruf besar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.66",
       "published_at": "2026-12-24T11:29:35Z",
-      "body": "## GGID Track 1.0.66\n\n- Tombol Mic tidak lagi terlepas sendiri saat jari bergeser sedikit, misalnya di mobil yang sedang berjalan. Pesan suara terekam selama tombol ditahan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.66.apk",
