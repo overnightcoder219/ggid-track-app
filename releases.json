@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.73",
+      "published_at": "2026-12-25T19:16:42Z",
+      "body": "## GGID Track 1.0.73\n\n- Kendaraan yang offline atau posisinya sudah lama tidak lagi menampilkan kecepatan terakhir di peta dan detailnya, karena itu bukan kecepatan saat ini.\n- Halaman detail perangkat sekarang juga menulis status \"Posisi lama\", sama seperti peta dan web.\n- Status di tab Kendaraan sekarang sama dengan web. Kendaraan yang lama offline ditulis \"Offline\", bukan lagi \"Nonaktif\". Di filter, pilihannya menjadi \"Offline < 24 jam\" dan \"Offline > 24 jam\".\n- Kendaraan dengan \"Posisi lama\" ikut dihitung sebagai Bergerak di tab Kendaraan dan filternya, sama seperti di peta.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.73.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.72",
       "published_at": "2026-12-25T19:08:40Z",
       "body": "## GGID Track 1.0.72\n\n- Kendaraan yang berdekatan di peta sekarang digabung menjadi satu lingkaran berisi jumlahnya. Ketuk lingkaran untuk melihat daftar kendaraannya, lalu ketuk salah satu untuk membukanya. Perbesar peta dan lingkarannya terpecah menjadi kendaraan satu per satu.\n- Tidak ingin digabung? Buka **Alat peta** dan ketuk tombol kotak-kotak untuk mematikannya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.70",
       "published_at": "2026-12-25T17:57:51Z",
-      "body": "## GGID Track 1.0.70\n\n- Kendaraan di peta sekarang digambar tampak dari atas, sama seperti di web: mobil, van, truk, bus, motor, atau kapal sesuai jenisnya. Warnanya mengikuti status dan gambarnya berputar mengikuti arah jalan. Kendaraan yang punya ikon unggahan tetap memakai ikonnya.\n- Ikon unggahan di daftar kendaraan dan daftar Perangkat tidak lagi tampil kecil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.70.apk",
