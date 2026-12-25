@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.71",
+      "published_at": "2026-12-25T18:45:01Z",
+      "body": "## GGID Track 1.0.71\n\n- Mic dan Telepon sekarang diatur terpisah. Di pengaturan dashcam (administrator) ada dua sakelar, **Izinkan Mic** dan **Izinkan Telepon**, jadi Telepon bisa dimatikan sementara Mic tetap nyala, atau sebaliknya.\n- Tombol Mic dan Telepon di Kamera Live mengikuti sakelar masing-masing. Yang dimatikan tidak tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.71.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.70",
       "published_at": "2026-12-25T17:57:51Z",
       "body": "## GGID Track 1.0.70\n\n- Kendaraan di peta sekarang digambar tampak dari atas, sama seperti di web: mobil, van, truk, bus, motor, atau kapal sesuai jenisnya. Warnanya mengikuti status dan gambarnya berputar mengikuti arah jalan. Kendaraan yang punya ikon unggahan tetap memakai ikonnya.\n- Ikon unggahan di daftar kendaraan dan daftar Perangkat tidak lagi tampil kecil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.70.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.68",
       "published_at": "2026-12-25T05:16:06Z",
-      "body": "## GGID Track 1.0.68\n\n- Nama kendaraan di peta tidak lagi menumpuk. Nama yang akan menutupi nama lain disembunyikan dan muncul lagi saat peta diperbesar. Kendaraan yang dipilih dan yang disematkan didahulukan.\n- Tulisan menu bawah (Peta, Perangkat, Kejadian, Akun) tidak lagi terpotong di HP yang menyembunyikan garis gestur atau memakai ukuran huruf besar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.68.apk",
