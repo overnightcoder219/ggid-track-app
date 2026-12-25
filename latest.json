@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.70",
-  "versionCode": 1000070,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.70/GGID-Track-1.0.70.apk",
-  "sha256": "9ab4e77ca76ffa10df9edffbb8b51bab2dde15c7c255c70fff171391d8a603e3",
-  "notes": "• Kendaraan di peta sekarang digambar tampak dari atas, sama seperti di web: mobil, van, truk, bus, motor, atau kapal sesuai jenisnya. Warnanya mengikuti status dan gambarnya berputar mengikuti arah jalan. Kendaraan yang punya ikon unggahan tetap memakai ikonnya.\n• Ikon unggahan di daftar kendaraan dan daftar Perangkat tidak lagi tampil kecil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.71",
+  "versionCode": 1000071,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.71/GGID-Track-1.0.71.apk",
+  "sha256": "d476c9d843a4feb3403613025d17efd327f84c978a735a78ee2de61002823e34",
+  "notes": "• Mic dan Telepon sekarang diatur terpisah. Di pengaturan dashcam (administrator) ada dua sakelar, Izinkan Mic dan Izinkan Telepon, jadi Telepon bisa dimatikan sementara Mic tetap nyala, atau sebaliknya.\n• Tombol Mic dan Telepon di Kamera Live mengikuti sakelar masing-masing. Yang dimatikan tidak tampil.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
