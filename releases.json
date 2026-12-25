@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.68",
+      "published_at": "2026-12-25T05:16:06Z",
+      "body": "## GGID Track 1.0.68\n\n- Nama kendaraan di peta tidak lagi menumpuk. Nama yang akan menutupi nama lain disembunyikan dan muncul lagi saat peta diperbesar. Kendaraan yang dipilih dan yang disematkan didahulukan.\n- Tulisan menu bawah (Peta, Perangkat, Kejadian, Akun) tidak lagi terpotong di HP yang menyembunyikan garis gestur atau memakai ukuran huruf besar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.68.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.67",
       "published_at": "2026-12-25T00:19:31Z",
       "body": "## GGID Track 1.0.67\n\n- Peta menampilkan paling banyak 100 kendaraan sekaligus, supaya tetap lancar di HP lama. Kendaraan yang dipilih dan yang disematkan selalu tampil. Tekan **Tampilkan semua** kalau ingin melihat semuanya. Daftar kendaraan tetap lengkap.\n- Nama kendaraan di peta disembunyikan saat lebih dari 100 kendaraan terlihat. Perbesar peta atau pakai filter untuk memunculkannya lagi.\n- Jarak hari ini dihitung sejak pukul 00.00 menurut zona waktu akun Anda, tidak lagi selalu WIB.\n- Kendaraan yang Anda sembunyikan di peta muncul lagi saat aplikasi dibuka ulang, kecuali Anda memilih untuk mengingatnya di pengaturan tampilan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.67.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.65",
       "published_at": "2026-12-24T07:21:21Z",
-      "body": "## GGID Track 1.0.65\n\n- Layar Live tidak lagi tertutup tulisan \"Memuat\" saat kamera baru dibuka. Setiap kamera menampilkan statusnya sendiri.\n- Kamera yang gagal dimuat bisa dicoba lagi sendiri-sendiri lewat tombol di kotaknya, tanpa menghentikan kamera lain.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.65.apk",
