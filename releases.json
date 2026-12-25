@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.67",
+      "published_at": "2026-12-25T00:19:31Z",
+      "body": "## GGID Track 1.0.67\n\n- Peta menampilkan paling banyak 100 kendaraan sekaligus, supaya tetap lancar di HP lama. Kendaraan yang dipilih dan yang disematkan selalu tampil. Tekan **Tampilkan semua** kalau ingin melihat semuanya. Daftar kendaraan tetap lengkap.\n- Nama kendaraan di peta disembunyikan saat lebih dari 100 kendaraan terlihat. Perbesar peta atau pakai filter untuk memunculkannya lagi.\n- Jarak hari ini dihitung sejak pukul 00.00 menurut zona waktu akun Anda, tidak lagi selalu WIB.\n- Kendaraan yang Anda sembunyikan di peta muncul lagi saat aplikasi dibuka ulang, kecuali Anda memilih untuk mengingatnya di pengaturan tampilan web.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.67.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.66",
       "published_at": "2026-12-24T11:29:35Z",
       "body": "## GGID Track 1.0.66\n\n- Tombol Mic tidak lagi terlepas sendiri saat jari bergeser sedikit, misalnya di mobil yang sedang berjalan. Pesan suara terekam selama tombol ditahan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.64",
       "published_at": "2026-12-24T02:36:58Z",
-      "body": "## GGID Track 1.0.64\n\n- Aplikasi siap untuk bicara dua arah di dashcam JC400. Tombol Mic aktif di JC400 yang sudah disiapkan admin SentraGPS; JC400 lain tetap seperti sebelumnya, dengan keterangan yang lebih jelas saat tombolnya ditekan.\n- Telepon ke dashcam JC400 tetap belum tersedia, dan keterangannya kini terpisah dari keterangan Mic.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.64.apk",
