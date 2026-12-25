@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.75",
+      "published_at": "2026-12-25T19:52:59Z",
+      "body": "## GGID Track 1.0.75\n\n- Kendaraan yang parkir di titik yang sama sekarang bisa dibuka satu per satu. Ketuk lingkaran berisi angka, lalu ketuk \"Lihat detail\" pada kendaraan yang dicari.\n- Tombol \"Sebarkan di peta\" menampilkan ikon kendaraan di titik yang sama secara berdampingan, dengan garis ke lokasi sebenarnya. Ketuk peta untuk menyatukannya lagi. Paling banyak 12 kendaraan; lebih dari itu gunakan daftarnya.\n- Peta lebih jarang menggabungkan kendaraan: hanya yang ikonnya saling menutupi. Memilih ikon yang lebih kecil membuat lebih banyak kendaraan tampil sendiri.\n- Saat peta digeser atau di-zoom, kendaraan yang dipilih kembali ikut digabung seperti kendaraan lain. Detailnya tetap terbuka.\n- Angka odometer mengikuti koreksi yang disimpan di web, sehingga sama dengan dasbor kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.75.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.74",
       "published_at": "2026-12-25T19:35:01Z",
       "body": "## GGID Track 1.0.74\n\n- Label kendaraan di peta bisa menampilkan **Pelat nomor**. Pilih di Akun → Tampilan. Kendaraan yang pelatnya belum diisi memakai namanya.\n- Kalau memakai Google Maps, sekarang ada tombol **Tampilkan lalu lintas** di Alat peta untuk melihat jalan yang lancar dan yang padat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.74.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.72",
       "published_at": "2026-12-25T19:08:40Z",
-      "body": "## GGID Track 1.0.72\n\n- Kendaraan yang berdekatan di peta sekarang digabung menjadi satu lingkaran berisi jumlahnya. Ketuk lingkaran untuk melihat daftar kendaraannya, lalu ketuk salah satu untuk membukanya. Perbesar peta dan lingkarannya terpecah menjadi kendaraan satu per satu.\n- Tidak ingin digabung? Buka **Alat peta** dan ketuk tombol kotak-kotak untuk mematikannya.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.72.apk",
