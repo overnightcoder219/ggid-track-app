@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.77",
-  "versionCode": 1000077,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.77/GGID-Track-1.0.77.apk",
-  "sha256": "5329d65437181889321244794287d62565edd189810214a68df882e7f8f42ecf",
-  "notes": "• Pesan Mic tidak lagi gagal kalau Anda membalas agak lama atau berbicara panjang.\n• Kalau sambungan bicara terputus, pesan dikirim ulang sekali secara otomatis.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.78",
+  "versionCode": 1000078,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.78/GGID-Track-1.0.78.apk",
+  "sha256": "c2d4b0920064b676a5c0f268994bb3d2f574eddc4add2a5674f051c176b8996b",
+  "notes": "• Tombol Mic sekarang bisa dipakai dengan dua cara: tahan selama bicara, atau ketuk untuk mulai dan ketuk lagi untuk mengirim. Pilih di Akun → Tombol Mic.\n• Saat memakai mode ketuk, waktu rekam dan tombol Batal tampil di atas video.\n• Kode masuk lewat e-mail: kalau Anda menyalakannya di Akun saya di web, aplikasi meminta kode 6 angka setelah kata sandi.\n• Kalau kata sandi Anda dibuatkan orang lain, aplikasi membuka halaman web untuk membuat kata sandi baru.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
