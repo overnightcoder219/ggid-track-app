@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.78",
+      "published_at": "2026-12-26T14:09:03Z",
+      "body": "## GGID Track 1.0.78\n\n- Tombol Mic sekarang bisa dipakai dengan dua cara: tahan selama bicara, atau ketuk untuk mulai dan ketuk lagi untuk mengirim. Pilih di Akun → Tombol Mic.\n- Saat memakai mode ketuk, waktu rekam dan tombol Batal tampil di atas video.\n- Kode masuk lewat e-mail: kalau Anda menyalakannya di Akun saya di web, aplikasi meminta kode 6 angka setelah kata sandi.\n- Kalau kata sandi Anda dibuatkan orang lain, aplikasi membuka halaman web untuk membuat kata sandi baru.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.78.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.77",
       "published_at": "2026-12-26T01:52:17Z",
       "body": "## GGID Track 1.0.77\n\n- Pesan Mic tidak lagi gagal kalau Anda membalas agak lama atau berbicara panjang.\n- Kalau sambungan bicara terputus, pesan dikirim ulang sekali secara otomatis.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.75",
       "published_at": "2026-12-25T19:52:59Z",
-      "body": "## GGID Track 1.0.75\n\n- Kendaraan yang parkir di titik yang sama sekarang bisa dibuka satu per satu. Ketuk lingkaran berisi angka, lalu ketuk \"Lihat detail\" pada kendaraan yang dicari.\n- Tombol \"Sebarkan di peta\" menampilkan ikon kendaraan di titik yang sama secara berdampingan, dengan garis ke lokasi sebenarnya. Ketuk peta untuk menyatukannya lagi. Paling banyak 12 kendaraan; lebih dari itu gunakan daftarnya.\n- Peta lebih jarang menggabungkan kendaraan: hanya yang ikonnya saling menutupi. Memilih ikon yang lebih kecil membuat lebih banyak kendaraan tampil sendiri.\n- Saat peta digeser atau di-zoom, kendaraan yang dipilih kembali ikut digabung seperti kendaraan lain. Detailnya tetap terbuka.\n- Angka odometer mengikuti koreksi yang disimpan di web, sehingga sama dengan dasbor kendaraan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.75.apk",
