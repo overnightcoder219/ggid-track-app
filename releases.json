@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.79",
+      "published_at": "2026-12-26T14:36:32Z",
+      "body": "## GGID Track 1.0.79\n\n- Daftar \"Perangkat yang masuk\" di web (Akun saya) sekarang menampilkan merek dan tipe HP yang memakai aplikasi ini, misalnya \"samsung SM-A546E\". Buka aplikasi sekali setelah memperbarui supaya tipenya muncul.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.79.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.78",
       "published_at": "2026-12-26T14:09:03Z",
       "body": "## GGID Track 1.0.78\n\n- Tombol Mic sekarang bisa dipakai dengan dua cara: tahan selama bicara, atau ketuk untuk mulai dan ketuk lagi untuk mengirim. Pilih di Akun → Tombol Mic.\n- Saat memakai mode ketuk, waktu rekam dan tombol Batal tampil di atas video.\n- Kode masuk lewat e-mail: kalau Anda menyalakannya di Akun saya di web, aplikasi meminta kode 6 angka setelah kata sandi.\n- Kalau kata sandi Anda dibuatkan orang lain, aplikasi membuka halaman web untuk membuat kata sandi baru.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.78.apk",
-          "download_count": 0
+          "download_count": 2
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.76",
       "published_at": "2026-12-25T21:21:28Z",
-      "body": "## GGID Track 1.0.76\n\n- Saat berhenti mengikuti kendaraan, detail kendaraannya ikut tertutup. Ini berlaku saat Anda menggeser atau zoom peta, atau menekan tombol Mengikuti.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.76.apk",
