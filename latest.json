@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.76",
-  "versionCode": 1000076,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.76/GGID-Track-1.0.76.apk",
-  "sha256": "353cde0f8d33fd5dd72028f58e06606a206c6bac3bee701429fa40613bdf993a",
-  "notes": "• Saat berhenti mengikuti kendaraan, detail kendaraannya ikut tertutup. Ini berlaku saat Anda menggeser atau zoom peta, atau menekan tombol Mengikuti.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.77",
+  "versionCode": 1000077,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.77/GGID-Track-1.0.77.apk",
+  "sha256": "5329d65437181889321244794287d62565edd189810214a68df882e7f8f42ecf",
+  "notes": "• Pesan Mic tidak lagi gagal kalau Anda membalas agak lama atau berbicara panjang.\n• Kalau sambungan bicara terputus, pesan dikirim ulang sekali secara otomatis.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
