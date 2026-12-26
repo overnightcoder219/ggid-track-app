@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.77",
+      "published_at": "2026-12-26T01:52:17Z",
+      "body": "## GGID Track 1.0.77\n\n- Pesan Mic tidak lagi gagal kalau Anda membalas agak lama atau berbicara panjang.\n- Kalau sambungan bicara terputus, pesan dikirim ulang sekali secara otomatis.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.77.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.76",
       "published_at": "2026-12-25T21:21:28Z",
       "body": "## GGID Track 1.0.76\n\n- Saat berhenti mengikuti kendaraan, detail kendaraannya ikut tertutup. Ini berlaku saat Anda menggeser atau zoom peta, atau menekan tombol Mengikuti.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.76.apk",
-          "download_count": 2
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.74",
       "published_at": "2026-12-25T19:35:01Z",
-      "body": "## GGID Track 1.0.74\n\n- Label kendaraan di peta bisa menampilkan **Pelat nomor**. Pilih di Akun → Tampilan. Kendaraan yang pelatnya belum diisi memakai namanya.\n- Kalau memakai Google Maps, sekarang ada tombol **Tampilkan lalu lintas** di Alat peta untuk melihat jalan yang lancar dan yang padat.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.74.apk",
