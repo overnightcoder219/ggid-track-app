@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.82",
+      "published_at": "2026-12-27T20:12:29Z",
+      "body": "## GGID Track 1.0.82\n\n- Di Riwayat, garis rute sekarang berwarna menurut kecepatan: biru untuk pelan, kuning untuk sedang, merah untuk yang melebihi batas. Batasnya mengikuti batas kecepatan kendaraan itu, atau batas umum kalau kendaraannya belum punya. Angkanya tertulis di panel bawah peta. Untuk kembali ke satu warna, buka Lapisan lalu matikan \"Kecepatan\".\n- Di Riwayat, seluruh rute sekarang langsung terlihat di peta. Sebelumnya sebagian tertutup panel bawah.\n- Peringatan parkir yang melewati batas waktu sekarang tampil dengan nama \"Parkir terlalu lama\".\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.82.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.81",
       "published_at": "2026-12-27T19:11:41Z",
       "body": "## GGID Track 1.0.81\n\n- Mic di dashcam JC400: suara Anda mulai terdengar di mobil sekitar 2 detik setelah Anda bicara, walau tombolnya belum dilepas. Dulu suaranya baru dikirim setelah Anda selesai bicara. Kalau jaringan putus di tengah pesan, pesannya tetap dikirim utuh setelah tombol dilepas.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.81.apk",
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.79",
       "published_at": "2026-12-26T14:36:32Z",
-      "body": "## GGID Track 1.0.79\n\n- Daftar \"Perangkat yang masuk\" di web (Akun saya) sekarang menampilkan merek dan tipe HP yang memakai aplikasi ini, misalnya \"samsung SM-A546E\". Buka aplikasi sekali setelah memperbarui supaya tipenya muncul.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.79.apk",
