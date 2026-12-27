@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.82",
-  "versionCode": 1000082,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.82/GGID-Track-1.0.82.apk",
-  "sha256": "cc2d0971d7272403f7e7e3d4b9ab8fbb48992ba7ec3dd7ef3495b77467e8284e",
-  "notes": "• Di Riwayat, garis rute sekarang berwarna menurut kecepatan: biru untuk pelan, kuning untuk sedang, merah untuk yang melebihi batas. Batasnya mengikuti batas kecepatan kendaraan itu, atau batas umum kalau kendaraannya belum punya. Angkanya tertulis di panel bawah peta. Untuk kembali ke satu warna, buka Lapisan lalu matikan \"Kecepatan\".\n• Di Riwayat, seluruh rute sekarang langsung terlihat di peta. Sebelumnya sebagian tertutup panel bawah.\n• Peringatan parkir yang melewati batas waktu sekarang tampil dengan nama \"Parkir terlalu lama\".\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.83",
+  "versionCode": 1000083,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.83/GGID-Track-1.0.83.apk",
+  "sha256": "dfaada717f4046c39235dcfa697b2fab89e3c02ae71ee59206835f9c0add2f10",
+  "notes": "• Peta di Riwayat sekarang jauh lebih luas. Daftar perjalanan, berhenti dan grafik lengkapnya ada di tombol \"Rincian\" pada panel bawah. Tombol putar tetap terlihat.\n• Di Riwayat, ketuk nama kendaraan di atas untuk mencari dan membuka kendaraan lain. Periodenya tetap sama.\n• Untuk memilih tanggal sendiri di Riwayat, ketuk ikon kalender di samping pilihan hari.\n• Pencarian kendaraan lebih mudah: \"truk 01\" menemukan \"Truk Box 01\".\n• Warna biru (pelan) di garis Riwayat sekarang sampai 35% dari batas kecepatan. Sebelumnya 50%.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
