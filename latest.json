@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.80",
-  "versionCode": 1000080,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.80/GGID-Track-1.0.80.apk",
-  "sha256": "3ed3ad6848327e0f86aab4414a449e49d5c780ac34b5038b721c83e1acefc4b4",
-  "notes": "• Di peta, kendaraan yang jenisnya masih bawaan sekarang digambar sebagai mobil, tidak lagi lingkaran dengan panah.\n• Kendaraan yang dipilih di peta diberi garis tepi biru yang mengikuti bentuknya.\n• Daftar \"Perangkat yang masuk\" di web (Akun saya) sekarang juga menampilkan versi Android dan versi aplikasi di HP ini, dan satu HP tampil sebagai satu baris walaupun masuk berkali-kali. Buka aplikasi sekali setelah memperbarui supaya datanya muncul.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.81",
+  "versionCode": 1000081,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.81/GGID-Track-1.0.81.apk",
+  "sha256": "77f158609387806cc90c7c885a4fec9ec388b601c4569ec2acd64c7273e0e75a",
+  "notes": "• Mic di dashcam JC400: suara Anda mulai terdengar di mobil sekitar 2 detik setelah Anda bicara, walau tombolnya belum dilepas. Dulu suaranya baru dikirim setelah Anda selesai bicara. Kalau jaringan putus di tengah pesan, pesannya tetap dikirim utuh setelah tombol dilepas.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
