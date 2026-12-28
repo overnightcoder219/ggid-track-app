@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.86",
-  "versionCode": 1000086,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.86/GGID-Track-1.0.86.apk",
-  "sha256": "59cb4876fa77b94bdb26247ddc8c150d1d168b57eb60d72c01e7104251604c36",
-  "notes": "• Angka pada gelembung di peta sekarang selalu sama dengan jumlah kendaraan di dalamnya. Sebelumnya angkanya kadang tertinggal, misalnya tertulis 3 padahal isinya 14.\n• Panel kendaraan di peta sekarang muncul ringkas, jadi kendaraannya tetap terlihat. Tombol Live, Rute dan Detail langsung ada di situ. Tarik ke atas atau ketuk tanda panah untuk melihat data lainnya.\n• Di Riwayat, tombol Rincian sekarang menggeser panel dengan halus di atas peta. Peta tidak lagi berubah ukuran, dan panelnya juga bisa ditarik dengan jari.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.87",
+  "versionCode": 1000087,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.87/GGID-Track-1.0.87.apk",
+  "sha256": "492f06b8043fe969499716b4a52bd708ed879861eea15d3e19493e741af1594b",
+  "notes": "• Alamat di panel kendaraan tampil singkat: jalan, kelurahan, dan kota. Ketuk untuk melihat alamat lengkap.\n• Di layar peta satu kendaraan, koordinatnya ikut muncul setelah alamat diketuk.\n• Tulisan tombol seperti Pengaturan tidak lagi terpotong saat ukuran huruf HP diperbesar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
