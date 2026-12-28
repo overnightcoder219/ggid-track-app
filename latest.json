@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.83",
-  "versionCode": 1000083,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.83/GGID-Track-1.0.83.apk",
-  "sha256": "dfaada717f4046c39235dcfa697b2fab89e3c02ae71ee59206835f9c0add2f10",
-  "notes": "• Peta di Riwayat sekarang jauh lebih luas. Daftar perjalanan, berhenti dan grafik lengkapnya ada di tombol \"Rincian\" pada panel bawah. Tombol putar tetap terlihat.\n• Di Riwayat, ketuk nama kendaraan di atas untuk mencari dan membuka kendaraan lain. Periodenya tetap sama.\n• Untuk memilih tanggal sendiri di Riwayat, ketuk ikon kalender di samping pilihan hari.\n• Pencarian kendaraan lebih mudah: \"truk 01\" menemukan \"Truk Box 01\".\n• Warna biru (pelan) di garis Riwayat sekarang sampai 35% dari batas kecepatan. Sebelumnya 50%.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.84",
+  "versionCode": 1000084,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.84/GGID-Track-1.0.84.apk",
+  "sha256": "a6af38e9d9d040de4e0cc0fd7b94e26e3379f3aba97407ce1da1559229fdd555",
+  "notes": "• Di Riwayat, tombol putar, stop, kecepatan dan zoom di \"Rincian\" sekarang satu baris, jadi petanya lebih luas.\n• Zoom grafik di \"Rincian\" ada di balik ikon kaca pembesar: ketuk, lalu geser atau tekan − dan +. Tombol di ujung kanan menampilkan seluruh perjalanan lagi.\n• Membuka dan menutup \"Rincian\" sekarang bergeser halus, dan petanya ikut menyesuaikan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
