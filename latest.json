@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.84",
-  "versionCode": 1000084,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.84/GGID-Track-1.0.84.apk",
-  "sha256": "a6af38e9d9d040de4e0cc0fd7b94e26e3379f3aba97407ce1da1559229fdd555",
-  "notes": "• Di Riwayat, tombol putar, stop, kecepatan dan zoom di \"Rincian\" sekarang satu baris, jadi petanya lebih luas.\n• Zoom grafik di \"Rincian\" ada di balik ikon kaca pembesar: ketuk, lalu geser atau tekan − dan +. Tombol di ujung kanan menampilkan seluruh perjalanan lagi.\n• Membuka dan menutup \"Rincian\" sekarang bergeser halus, dan petanya ikut menyesuaikan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.85",
+  "versionCode": 1000085,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.85/GGID-Track-1.0.85.apk",
+  "sha256": "8f480a7175aa5f297f2fa663d3711f9bcbaac0ff507d88974a91c03fcf5e83fd",
+  "notes": "• Label kendaraan di peta sekarang punya segitiga kecil yang menunjuk ke kendaraannya, jadi pemilik label jelas walau kendaraannya berdekatan.\n• Label mencari sisi yang kosong: atas, bawah, kanan, lalu kiri. Lebih banyak kendaraan yang berlabel, dan label tidak menutupi kendaraan lain.\n• Tampilan label sama dengan di web: putih (gelap di mode gelap), dan biru untuk kendaraan yang dipilih.\n• Di halaman Foto, tiap foto dan klip menampilkan asalnya: Live, Kartu SD, Kamera, Alarm atau Time-lapse.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
