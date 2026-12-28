@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.88",
+      "published_at": "2026-12-28T08:42:02Z",
+      "body": "## GGID Track 1.0.88\n\n- Warna status kendaraan diganti: Berhenti sekarang abu-abu dan Offline merah muda. Bergerak tetap hijau dan Idle tetap kuning tua.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.88.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.87",
       "published_at": "2026-12-28T08:20:11Z",
       "body": "## GGID Track 1.0.87\n\n- Alamat di panel kendaraan tampil singkat: jalan, kelurahan, dan kota. Ketuk untuk melihat alamat lengkap.\n- Di layar peta satu kendaraan, koordinatnya ikut muncul setelah alamat diketuk.\n- Tulisan tombol seperti Pengaturan tidak lagi terpotong saat ukuran huruf HP diperbesar.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.87.apk",
-          "download_count": 0
+          "download_count": 1
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.85",
       "published_at": "2026-12-28T04:09:51Z",
-      "body": "## GGID Track 1.0.85\n\n- Label kendaraan di peta sekarang punya segitiga kecil yang menunjuk ke kendaraannya, jadi pemilik label jelas walau kendaraannya berdekatan.\n- Label mencari sisi yang kosong: atas, bawah, kanan, lalu kiri. Lebih banyak kendaraan yang berlabel, dan label tidak menutupi kendaraan lain.\n- Tampilan label sama dengan di web: putih (gelap di mode gelap), dan biru untuk kendaraan yang dipilih.\n- Di halaman Foto, tiap foto dan klip menampilkan asalnya: Live, Kartu SD, Kamera, Alarm atau Time-lapse.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.85.apk",
