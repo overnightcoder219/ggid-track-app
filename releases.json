@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.84",
+      "published_at": "2026-12-28T02:56:39Z",
+      "body": "## GGID Track 1.0.84\n\n- Di Riwayat, tombol putar, stop, kecepatan dan zoom di \"Rincian\" sekarang satu baris, jadi petanya lebih luas.\n- Zoom grafik di \"Rincian\" ada di balik ikon kaca pembesar: ketuk, lalu geser atau tekan − dan +. Tombol di ujung kanan menampilkan seluruh perjalanan lagi.\n- Membuka dan menutup \"Rincian\" sekarang bergeser halus, dan petanya ikut menyesuaikan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.84.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.83",
       "published_at": "2026-12-27T21:26:16Z",
       "body": "## GGID Track 1.0.83\n\n- Peta di Riwayat sekarang jauh lebih luas. Daftar perjalanan, berhenti dan grafik lengkapnya ada di tombol \"Rincian\" pada panel bawah. Tombol putar tetap terlihat.\n- Di Riwayat, ketuk nama kendaraan di atas untuk mencari dan membuka kendaraan lain. Periodenya tetap sama.\n- Untuk memilih tanggal sendiri di Riwayat, ketuk ikon kalender di samping pilihan hari.\n- Pencarian kendaraan lebih mudah: \"truk 01\" menemukan \"Truk Box 01\".\n- Warna biru (pelan) di garis Riwayat sekarang sampai 35% dari batas kecepatan. Sebelumnya 50%.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.81",
       "published_at": "2026-12-27T19:11:41Z",
-      "body": "## GGID Track 1.0.81\n\n- Mic di dashcam JC400: suara Anda mulai terdengar di mobil sekitar 2 detik setelah Anda bicara, walau tombolnya belum dilepas. Dulu suaranya baru dikirim setelah Anda selesai bicara. Kalau jaringan putus di tengah pesan, pesannya tetap dikirim utuh setelah tombol dilepas.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.81.apk",
