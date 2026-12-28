@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.86",
+      "published_at": "2026-12-28T06:21:06Z",
+      "body": "## GGID Track 1.0.86\n\n- Angka pada gelembung di peta sekarang selalu sama dengan jumlah kendaraan di dalamnya. Sebelumnya angkanya kadang tertinggal, misalnya tertulis 3 padahal isinya 14.\n- Panel kendaraan di peta sekarang muncul ringkas, jadi kendaraannya tetap terlihat. Tombol Live, Rute dan Detail langsung ada di situ. Tarik ke atas atau ketuk tanda panah untuk melihat data lainnya.\n- Di Riwayat, tombol Rincian sekarang menggeser panel dengan halus di atas peta. Peta tidak lagi berubah ukuran, dan panelnya juga bisa ditarik dengan jari.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.86.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.85",
       "published_at": "2026-12-28T04:09:51Z",
       "body": "## GGID Track 1.0.85\n\n- Label kendaraan di peta sekarang punya segitiga kecil yang menunjuk ke kendaraannya, jadi pemilik label jelas walau kendaraannya berdekatan.\n- Label mencari sisi yang kosong: atas, bawah, kanan, lalu kiri. Lebih banyak kendaraan yang berlabel, dan label tidak menutupi kendaraan lain.\n- Tampilan label sama dengan di web: putih (gelap di mode gelap), dan biru untuk kendaraan yang dipilih.\n- Di halaman Foto, tiap foto dan klip menampilkan asalnya: Live, Kartu SD, Kamera, Alarm atau Time-lapse.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.85.apk",
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.83",
       "published_at": "2026-12-27T21:26:16Z",
-      "body": "## GGID Track 1.0.83\n\n- Peta di Riwayat sekarang jauh lebih luas. Daftar perjalanan, berhenti dan grafik lengkapnya ada di tombol \"Rincian\" pada panel bawah. Tombol putar tetap terlihat.\n- Di Riwayat, ketuk nama kendaraan di atas untuk mencari dan membuka kendaraan lain. Periodenya tetap sama.\n- Untuk memilih tanggal sendiri di Riwayat, ketuk ikon kalender di samping pilihan hari.\n- Pencarian kendaraan lebih mudah: \"truk 01\" menemukan \"Truk Box 01\".\n- Warna biru (pelan) di garis Riwayat sekarang sampai 35% dari batas kecepatan. Sebelumnya 50%.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.83.apk",
@@ -315,7 +326,7 @@
       "assets": [
         {
           "name": "GGID-Track-1.0.57.apk",
-          "download_count": 4
+          "download_count": 5
         }
       ]
     },
