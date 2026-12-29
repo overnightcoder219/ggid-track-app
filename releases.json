@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.91",
+      "published_at": "2026-12-29T20:16:03Z",
+      "body": "## GGID Track 1.0.91\n\n- Ketuk notifikasi alert untuk langsung membuka foto, live, atau kendaraannya di peta. Jika ada dua kendaraan yang cocok, daftar alert yang terbuka.\n- Peta dan daftar kendaraan lebih ringan untuk akun dengan banyak kendaraan.\n- Perkiraan pemakaian data live JC400 menjadi sekitar 4 MB per menit saat dashcam memakai SD hemat.\n- Foto dari pemeriksaan kamera kini berlabel \"Cek kamera\".\n- Di Riwayat, tampilkan atau sembunyikan semua jenis kejadian dengan satu tombol.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.91.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.90",
       "published_at": "2026-12-29T13:33:12Z",
       "body": "## GGID Track 1.0.90\n\n- Mic ke dashcam berfungsi lagi. Sejak versi 1.0.81, pesan suara dari aplikasi ditolak server dan muncul \"Pesan gagal dikirim\", baik dengan ketuk maupun tahan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.90.apk",
-          "download_count": 0
+          "download_count": 3
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.88",
       "published_at": "2026-12-28T08:42:02Z",
-      "body": "## GGID Track 1.0.88\n\n- Warna status kendaraan diganti: Berhenti sekarang abu-abu dan Offline merah muda. Bergerak tetap hijau dan Idle tetap kuning tua.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.88.apk",
