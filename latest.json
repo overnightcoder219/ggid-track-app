@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.90",
-  "versionCode": 1000090,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.90/GGID-Track-1.0.90.apk",
-  "sha256": "c0cec1c891353d9272cc2a72a3ae53808d7cd81b0ef8b27431851280d11b168e",
-  "notes": "• Mic ke dashcam berfungsi lagi. Sejak versi 1.0.81, pesan suara dari aplikasi ditolak server dan muncul \"Pesan gagal dikirim\", baik dengan ketuk maupun tahan.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.91",
+  "versionCode": 1000091,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.91/GGID-Track-1.0.91.apk",
+  "sha256": "2052f9e3688fccae06af23b2358e12531321d09330ddef3bb2da34d101b56c34",
+  "notes": "• Ketuk notifikasi alert untuk langsung membuka foto, live, atau kendaraannya di peta. Jika ada dua kendaraan yang cocok, daftar alert yang terbuka.\n• Peta dan daftar kendaraan lebih ringan untuk akun dengan banyak kendaraan.\n• Perkiraan pemakaian data live JC400 menjadi sekitar 4 MB per menit saat dashcam memakai SD hemat.\n• Foto dari pemeriksaan kamera kini berlabel \"Cek kamera\".\n• Di Riwayat, tampilkan atau sembunyikan semua jenis kejadian dengan satu tombol.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
