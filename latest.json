@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.88",
-  "versionCode": 1000088,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.88/GGID-Track-1.0.88.apk",
-  "sha256": "0939278827395705eef64082c0b4fe97029d72b2f227ac9fdabd0cb6d1d249d8",
-  "notes": "• Warna status kendaraan diganti: Berhenti sekarang abu-abu dan Offline merah muda. Bergerak tetap hijau dan Idle tetap kuning tua.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.89",
+  "versionCode": 1000089,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.89/GGID-Track-1.0.89.apk",
+  "sha256": "68b3dd77e4aa0f8357a0c71cd59cf2bb245653ea00bc88ecc765473b9f3a6692",
+  "notes": "• Perkiraan pemakaian data live untuk dashcam JC400 diperbaiki menjadi sekitar 8,4 MB per menit.\n• Saat kuota video dashcam habis, aplikasi menjelaskan bahwa lokasi tetap terlacak dan kapan video bisa dipakai lagi.\n• Panel kendaraan lebih ringkas: baris Koordinat tidak lagi tampil sejak awal. Akun yang sudah mengatur panelnya sendiri tidak berubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
