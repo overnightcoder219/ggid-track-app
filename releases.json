@@ -1,13 +1,24 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.89",
+      "published_at": "2026-12-29T10:22:53Z",
+      "body": "## GGID Track 1.0.89\n\n- Perkiraan pemakaian data live untuk dashcam JC400 diperbaiki menjadi sekitar 8,4 MB per menit.\n- Saat kuota video dashcam habis, aplikasi menjelaskan bahwa lokasi tetap terlacak dan kapan video bisa dipakai lagi.\n- Panel kendaraan lebih ringkas: baris Koordinat tidak lagi tampil sejak awal. Akun yang sudah mengatur panelnya sendiri tidak berubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.89.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.88",
       "published_at": "2026-12-28T08:42:02Z",
       "body": "## GGID Track 1.0.88\n\n- Warna status kendaraan diganti: Berhenti sekarang abu-abu dan Offline merah muda. Bergerak tetap hijau dan Idle tetap kuning tua.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
       "assets": [
         {
           "name": "GGID-Track-1.0.88.apk",
-          "download_count": 3
+          "download_count": 5
         }
       ]
     },
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.86",
       "published_at": "2026-12-28T06:21:06Z",
-      "body": "## GGID Track 1.0.86\n\n- Angka pada gelembung di peta sekarang selalu sama dengan jumlah kendaraan di dalamnya. Sebelumnya angkanya kadang tertinggal, misalnya tertulis 3 padahal isinya 14.\n- Panel kendaraan di peta sekarang muncul ringkas, jadi kendaraannya tetap terlihat. Tombol Live, Rute dan Detail langsung ada di situ. Tarik ke atas atau ketuk tanda panah untuk melihat data lainnya.\n- Di Riwayat, tombol Rincian sekarang menggeser panel dengan halus di atas peta. Peta tidak lagi berubah ukuran, dan panelnya juga bisa ditarik dengan jari.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.86.apk",
