@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.92",
-  "versionCode": 1000092,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.92/GGID-Track-1.0.92.apk",
-  "sha256": "fbf60cb2b94642986b76ad523fbbd1eb4aafcb14524889c6ebde83d539c958c2",
-  "notes": "• Peringatan kamera terhalang di menu Kejadian kini memakai ikon kamera. Ketuk untuk membuka fotonya, atau layar Live kalau fotonya tidak ada.\n• Di filter Jenis Kejadian, peringatan ini sekarang masuk ke \"Kamera Terhalang\".\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.94",
+  "versionCode": 1000094,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.94/GGID-Track-1.0.94.apk",
+  "sha256": "a98209d6927fa1083cf94394870e71d9b80005a4bb5c2e34629119b6a19d4ebc",
+  "notes": "• Lihat rute kendaraan: tujuan, perkiraan waktu tiba, dan garis rutenya tampil di peta. Rute dibuat di web dan bisa diakhiri dari aplikasi.\n• Ringkasan punya tab Rute berisi semua rute yang berjalan dan yang tiba hari ini. Ketuk salah satunya untuk membukanya di peta.\n• Tombol Rute pada kendaraan kini bernama Riwayat. Isinya tetap sama.\n• Masuk dengan passkey: di layar masuk, tekan Masuk dengan passkey lalu pakai sidik jari, wajah, atau kunci layar HP, tanpa mengetik kata sandi. Tambahkan passkey lebih dulu di Akun saya pada web Sentra GPS, dibuka dari browser HP ini.\n• Aplikasi tidak lagi tertutup saat kendaraan dibuka di peta setelah ukuran huruf HP diubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
