@@ -1,7 +1,7 @@
 {
-  "versionName": "1.0.91",
-  "versionCode": 1000091,
-  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.91/GGID-Track-1.0.91.apk",
-  "sha256": "2052f9e3688fccae06af23b2358e12531321d09330ddef3bb2da34d101b56c34",
-  "notes": "• Ketuk notifikasi alert untuk langsung membuka foto, live, atau kendaraannya di peta. Jika ada dua kendaraan yang cocok, daftar alert yang terbuka.\n• Peta dan daftar kendaraan lebih ringan untuk akun dengan banyak kendaraan.\n• Perkiraan pemakaian data live JC400 menjadi sekitar 4 MB per menit saat dashcam memakai SD hemat.\n• Foto dari pemeriksaan kamera kini berlabel \"Cek kamera\".\n• Di Riwayat, tampilkan atau sembunyikan semua jenis kejadian dengan satu tombol.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
+  "versionName": "1.0.92",
+  "versionCode": 1000092,
+  "apk": "https://github.com/overnightcoder219/ggid-track-app/releases/download/v1.0.92/GGID-Track-1.0.92.apk",
+  "sha256": "fbf60cb2b94642986b76ad523fbbd1eb4aafcb14524889c6ebde83d539c958c2",
+  "notes": "• Peringatan kamera terhalang di menu Kejadian kini memakai ikon kamera. Ketuk untuk membuka fotonya, atau layar Live kalau fotonya tidak ada.\n• Di filter Jenis Kejadian, peringatan ini sekarang masuk ke \"Kamera Terhalang\".\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan."
 }
