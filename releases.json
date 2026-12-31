@@ -1,6 +1,17 @@
 {
   "releases": [
     {
+      "tag_name": "v1.0.95",
+      "published_at": "2026-12-31T19:51:54Z",
+      "body": "## GGID Track 1.0.95\n\n- Layar masuk mengingat e-mail terakhir yang masuk di HP ini, jadi Anda tinggal mengetik kata sandi atau memakai passkey. Kata sandi tidak disimpan.\n- Di Video Live, panel kamera kini digeser di atas peta. Petanya tidak lagi ikut membesar atau mengecil. Tombol Ke tengah pindah ke kanan atas peta.\n- Kalau akun Anda punya hak Matikan mesin dan kendaraannya punya relay, tombol Matikan/hidupkan mesin kini ada di panel kendaraan di peta. Mesin hanya bisa dimatikan saat kendaraan online dan kontaknya mati. Tombolnya baru tampil setelah diaktifkan admin.\n- Keyboard tidak lagi menutupi kolom yang sedang diisi, misalnya kata sandi di layar masuk.\n- Akun punya menu Hapus akun. Di sana Anda mengajukan penghapusan akun, dan bisa membatalkannya selama belum diproses. Akun dihapus hanya setelah permintaannya diperiksa.\n- Ikon aplikasi kini memakai logo GGID Track by Sentra GPS.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "assets": [
+        {
+          "name": "GGID-Track-1.0.95.apk",
+          "download_count": 0
+        }
+      ]
+    },
+    {
       "tag_name": "v1.0.94",
       "published_at": "2026-12-30T04:01:27Z",
       "body": "## GGID Track 1.0.94\n\n- Lihat rute kendaraan: tujuan, perkiraan waktu tiba, dan garis rutenya tampil di peta. Rute dibuat di web dan bisa diakhiri dari aplikasi.\n- Ringkasan punya tab Rute berisi semua rute yang berjalan dan yang tiba hari ini. Ketuk salah satunya untuk membukanya di peta.\n- Tombol Rute pada kendaraan kini bernama Riwayat. Isinya tetap sama.\n- Masuk dengan passkey: di layar masuk, tekan Masuk dengan passkey lalu pakai sidik jari, wajah, atau kunci layar HP, tanpa mengetik kata sandi. Tambahkan passkey lebih dulu di Akun saya pada web Sentra GPS, dibuka dari browser HP ini.\n- Aplikasi tidak lagi tertutup saat kendaraan dibuka di peta setelah ukuran huruf HP diubah.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
@@ -25,7 +36,7 @@
     {
       "tag_name": "v1.0.91",
       "published_at": "2026-12-29T20:16:03Z",
-      "body": "## GGID Track 1.0.91\n\n- Ketuk notifikasi alert untuk langsung membuka foto, live, atau kendaraannya di peta. Jika ada dua kendaraan yang cocok, daftar alert yang terbuka.\n- Peta dan daftar kendaraan lebih ringan untuk akun dengan banyak kendaraan.\n- Perkiraan pemakaian data live JC400 menjadi sekitar 4 MB per menit saat dashcam memakai SD hemat.\n- Foto dari pemeriksaan kamera kini berlabel \"Cek kamera\".\n- Di Riwayat, tampilkan atau sembunyikan semua jenis kejadian dengan satu tombol.\n\nPerbarui dari Akun → Tentang → Perbarui Sekarang. Data masuk tetap tersimpan.\n",
+      "body": "",
       "assets": [
         {
           "name": "GGID-Track-1.0.91.apk",
